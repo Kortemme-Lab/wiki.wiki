@@ -1,6 +1,6 @@
 ## Who can access this wiki
 
-This wiki is housed within a private repository on our lab's GitHub - that means only people who are members of the KortemmeLab github organization can access the information here.
+This wiki is housed within a private repository on our lab's GitHub - that means only people who are members of the KortemmeLab GitHub organization can access the information here.
 
 ## How to add/edit pages
 - Everyone is welcome to edit any of the pages using the "Edit" button at the upper right of any page, right above the sidebar.
