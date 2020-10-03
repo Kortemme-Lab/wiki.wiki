@@ -10,5 +10,5 @@ Here are quick links to the platforms we use. Further down are instructions on h
 - [Kortemme Lab cloud file storage](https://ucsf.app.box.com/folder/38961071473) using UCSF Box
 - [Slack](https://kortemmelab.slack.com)
 - [Public lab website](http://kortemmelab.ucsf.edu/)
-- [Internal lab website](https://guybrush.ucsf.edu/local/), access explained at "[[Logging on to stuff: a comprehensive guide]]"
-- [Old wiki](https://guybrush.ucsf.edu/html/wiki/index.php/Main_Page), access explained at "[[Logging on to stuff: a comprehensive guide]]"
+- [Internal lab website](https://guybrush.ucsf.edu/local/)
+- [Old wiki](https://guybrush.ucsf.edu/html/wiki/index.php/Main_Page)
