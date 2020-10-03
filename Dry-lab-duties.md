@@ -1,23 +1,26 @@
-In July 2020, XingJie led a discussion on our lab's IT System, and as a group we set a plan for moving forward. Below you'll find a list of Services with members in charge, followed by the full spreadsheet with decisions made at that meeting. Also, for instructions on accessing these services, look to 
+In July 2020, XingJie led a discussion on our lab's IT System, and as a group we set a plan for moving forward. Below you'll find a list of services with assigned people in charge, followed by the full spreadsheet with decisions made at that meeting. Also, for instructions on accessing these services, look to 
 
-- Google calendars and Google group email listserv: Chris
-- UCSF Box: Cody
-- Kortemme-Lab GitHub: Chris
-- Slack: Amy, Chris
-- Public Website (Weebly): Tanja
-- Guybrush: Lu, with sudo access for Lu, Rob, Connor
-- Lab MySQL database: Rob, XingJie
-- Ganon: Anum
-- Lab Desktops: Group effort, see the wiki page [[Lab Desktop PCs]]
-- CrashPlan backup/other backup: Cody
-- Backrub server: XingJie, Tanja
-- This wiki: Chris
+### Duties table
+Service | Assigned Person
+------- | ---------------
+Google calendars and Google group email listserv | Chris
+UCSF Box | Cody
+Kortemme-Lab GitHub and this wiki | Chris
+Slack | Amy, Chris
+Public Website (Weebly) | Tanja
+Guybrush | Lu, with sudo access for Lu, Rob, Connor
+Lab MySQL database | Rob, XingJie
+Ganon | Anum
+Lab Desktops | Group effort, see the wiki page [[Lab Desktop PCs]]
+CrashPlan backup/other backup | Cody
+Backrub server | XingJie, Tanja
 
-These services used to work, but will be retired:
+### These services used to work, but will be retired:
 - Internal Website hosted on guybrush:. Still up for the moment, but no one assigned to maintenance
 - kortemmeweb (old server): Down currently, as unable to update security as required by UCSF.
 
 
+### Full spreadsheet from the July 2020 meeting
 | Service status | Service type | Service | Duty | Suggestions | Responsible personnel | Comment|
 | -------------- | ------------ | ------- | ---- | ----------- | --------------------- | ------ |
 | Running | Cloud | Google calendar + group | Manage members | Very easy, no dedicated person required | | |
