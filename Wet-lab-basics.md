@@ -30,10 +30,13 @@ You are part of a lab, so it is important to be a good lab citizen, clean up aft
 - Enzymes must be treated correctly. Everyone uses them, so if you kill an enzyme you will ruin other people’s work. Enzymes need to be kept at -20° C at all times. They are stored in the freezer in a special storage block. This block can be removed and used on your bench for several minutes and it will keep the enzymes cold. Do not leave the enzymes on your bench for more than 5 minutes. If a tube of enzyme is almost empty, please order a new tube or let Sunny know to order a new one.
 - Do not vortex enzyme tubes (this will kill the enzyme).
 - Only dispense enzymes with clean tips – you do not want to contaminate the enzyme tube with anything.
-- Anytime you centrifuge, all tubes need to be balanced. This is very important. Unbalanced centrifugation is damaging to the centrifuge and can become dangerous in certain cases. Balance everything.
-- Gel Imager: trays are in a drawer underneath the imager, please rinse and wipe dry with a paper towel after use.
-- NanoDrop: after use, please wipe the sample pedestal with a KimWipe wetted with deionized water, followed by a dry KimWipe. Then, fold up a KimWipe, place it on the pedestal, and carefully close the NanoDrop for storage in the "down" position.
 
+### Common Equipment
+- Anytime you centrifuge, all tubes need to be balanced. This is very important. Unbalanced centrifugation is damaging to the centrifuge and can become dangerous in certain cases. Balance everything.
+- **Gel Imager**: trays are in a drawer underneath the imager, please rinse and wipe dry with a paper towel after use.
+- **NanoDrop**: after use, please wipe the sample pedestal with a KimWipe wetted with deionized water, followed by a dry KimWipe. Then, fold up a KimWipe, place it on the pedestal, and carefully close the NanoDrop for storage in the "down" position.
+- **Shakers**: We share shakers in the internal hallway (accessed via 309C), for both bacteria and yeast
+- **Incubators**: There is a 37C incubator in the internal hallways for bacterial plates. For 30C incubation, you can use the 30C room in Genentech Hall (3rd floor).
 
 ### Location of certain items
 - All common enzymes are in the -20° C freezer in room 309C. You can find IPTG and DTT in 1mL aliquots (1M) in the same -20° C freezer.
