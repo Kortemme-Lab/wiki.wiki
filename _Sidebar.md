@@ -1,7 +1,6 @@
 ### [[Home]]
 ***
-General
-***
+### General
 - [[General Lab on-boarding]]
   - [[(old) Information for new lab members]]
 - [[Lab links: Calendars, Google group, Github, Slack]]
@@ -9,16 +8,16 @@ General
   - [[HR stuff (Time sheets, e.g.)]]
 - [[Lab contact list]]
 - [[Ordering Info]]
-
-Wet Lab
 ***
+### Wet Lab
 - [[Wet lab on-boarding]]
 - [[Wet lab duties]]
 - [[Inventory instructions]]
   - [[Freezer storage Google doc link and instructions]]
 - [[Experimental Protocols]]
 - [[EHS/Safety/Disposal]]
-Dry Lab
+***
+### Dry Lab
   - [[Dry lab on-boarding]]
   - [[Dry lab duties]]
   - [[IT system]]
