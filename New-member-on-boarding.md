@@ -69,20 +69,25 @@ Here's a checklist of things you need to get going. We have a page with [[quick 
   - Biosafety Training
   - Blood Borne Pathogen Training
 - Get a lab coat and goggles from UCSF - [Instructions](https://ehs.ucsf.edu/ppe-fitting-appointments)
+- Common equipment:
+  - We share some equipment with our neighboring labs (PIs: Nevan Krogan, John Gordan, Klim Verba).
+  - All of this equipment should be assumed to have been touched by gloves
 
 ## Software
 - Box: Unlimited Cloud File storage
   - [Instructions on how to access](https://it.ucsf.edu/service/cloud-storage-box)
+  - Sync to your computer with [Box Drive](https://it.ucsf.edu/how-to/box-drive) or [Box Sync](https://it.ucsf.edu/how-to/box-sync). UCSF IT said they would be discontinuing support for Box Sync but that didn't happen when they said it would, so it might be fine to keep using. If you use Box Sync and they discontinue it, you won't lose any files, you'll just have to set up Box Drive to access your files on your computer. The files will remain safe in cloud storage.
 - Microsoft Office Products
- - Available at office.ucsf.edu in your browser. Login with UCSF SSO (Single Sign-On) (i.e. your UCSF id and email password)
- - To download office apps to your desktop, login to the browser version then in the Office 365 Home page you can use the "Install Office" drop-down menu.
- - [More instructions](https://it.ucsf.edu/service/office-365)
+  - Available at office.ucsf.edu in your browser. Login with UCSF SSO (Single Sign-On) (i.e. your UCSF id and email password)
+  - To download office apps to your desktop, login to the browser version then in the Office 365 Home page you can use the "Install Office" drop-down menu.
+  - [More instructions](https://it.ucsf.edu/service/office-365)
 
 ## Kitchen Use
 - We share the kitchen common area with several other labs, so please be respectful of the space and clean up after yourself.
 - The domestic water at the kitchen sink is safe SF drinking water from Hetch Hetchy.
 - Feel free to leave food in the refrigerator, it is expected that no one will touch it. Likewise, please don't take anyone else's food or ingredients without asking
-- The dishware is for general use. Please 
+- The dishware is for general use. Please either wash your dishes after you and place them in the drying rack, or wipe off residual food and place the dishes in the dishwasher. Please also contribute to starting/emptying the dishwasher and putting the dishes in the drying rack away!
+- If we run out of things like dish soap, hand soap, paper towels, etc., please let Sunny know and she can coordinate with the staff in the neighboring labs to replenish these common supplies.
 
 ## Where is stuff around the lab
 Here are the locations of some common items:
