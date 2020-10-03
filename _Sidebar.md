@@ -7,6 +7,7 @@
   - [[(outdated) Information for new lab members]]
 - [[UCSF info (Dept. links, ID cards, etc)]]
   - [[HR stuff (Time sheets, e.g.)]]
+  - [[Getting a replacement key for a desk in Byers]]
 - [[Lab contact list]]
 - [[Ordering Info]]
 ***
