@@ -20,7 +20,7 @@
   - [[BTS Custody Codes]]
 - [[Experimental Protocols]]
 - [[EHS/Safety/Disposal]]
-- [[Wet Lab Reproducibilit]]
+- [[Wet Lab Reproducibility]]
 ***
 ### Dry Lab
   - [[Dry lab on-boarding]]
