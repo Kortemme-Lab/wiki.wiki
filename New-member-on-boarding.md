@@ -3,10 +3,8 @@ We're glad you're here. This page serves as a first-stop for new members, but it
 
 Table of Contents:
 
-[[Lab accounts|New Member on boarding#Lab accounts]]
-[[Lab accounts|New Member on boarding#Lab accounts]]
+[[Lab accounts|New Member on boarding#Lab accounts]] | [[Wet Lab |New Member on boarding#If you will be working in the wet lab]] | [[Getting around |New Member on boarding#Getting around SF and the Bay Area]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | 
 
-[Arbitrary Link Text]()
 
 
 ## Lab accounts
@@ -24,7 +22,7 @@ Table of Contents:
 - Get a lab coat and goggles from UCSF - [Instructions](https://ehs.ucsf.edu/ppe-fitting-appointments)
 
 
-## Getting around San Francisco and the Bay Area
+## Getting around SF and the Bay Area
 
 ### UCSF Shuttles
 - UCSF runs a shuttle bus service between its campuses which is a good way of getting around parts of the city.
