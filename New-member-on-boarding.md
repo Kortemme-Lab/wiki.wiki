@@ -2,11 +2,14 @@
 ## Header
 
 ## Get notified about goings-on in lab
-- 
+- Get added to the Lab google group (email listserv), access to the Calendars, and added to the Slack. Links to all of these and more are at [[Lab links]].
 
-Some general things to do for working in the wet lab
+Some general things to do if you will be working in the wet lab
+- Please read [[Wet lab basics]], which explains our guidelines and general information on basic experimental procedures.
+- Have Sunny add you to the wet lab roster through RIO
+- Complete some trainings at the UC Learning Center. Login at https://training.ucsf.edu/, click on "Find A Course" to search for each course listing. After completion, your account at UC Learning Center will be updated, and you'll receive an email with a certificate as well. The courses you need to take are:
+  - Laboratory Safety for Researchers
+  - Liquid Nitrogen Safety
+  - Biosafety Training
+  - Blood Borne Pathogen Training
 - Get a lab coat and goggles from UCSF - [Instructions](https://ehs.ucsf.edu/ppe-fitting-appointments)
-- Complete some trainings on 
-
-
-If you will be working in the wet lab, please read [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Safety_training_for_new_members.pdf this document] which explains our guidelines and general information on basic experimental procedures. Please also read the [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Experimental_Kortemme_Lab.pdf safety training for new members]. This is the list of safety courses that new members need to take BEFORE they start working in the lab. Before doing any safety training, new lab members need to request an RIO account. To do so, follow [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Requesting_RIO_account.pdf these instructions].
