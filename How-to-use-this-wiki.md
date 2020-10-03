@@ -26,7 +26,8 @@ This wiki is housed within a private repository on our lab's GitHub - that means
 - Advanced search terms are described [here](https://docs.github.com/en/free-pro-team@latest/github/searching-for-information-on-github/searching-wikis)
 
 ## How to download this wiki
-Anyone can export a local copy of all pages by cloning the wiki. From a command line terminal, with git installed, type 
+Anyone with access to the wiki can export a local copy of all pages by cloning the wiki. From a command line terminal, with git installed, type 
 ```
 git clone https://github.com/Kortemme-Lab/wiki.wiki.git
 ```
+You might need to confirm your GitHub account password, which verifies that you have permission to download the wiki pages.
