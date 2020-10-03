@@ -1,6 +1,6 @@
 ### Instructions for getting a lab coat and goggles from UCSF
-- https://ehs.ucsf.edu/ppe-fitting-appointments). 
-- https://ehs.ucsf.edu/personal-protective-equipment-program).
+- https://ehs.ucsf.edu/ppe-fitting-appointments
+- https://ehs.ucsf.edu/personal-protective-equipment-program
 
 Steps:
 1. Ask the Safety Officer to add you to the lab’s roster through RIO.
