@@ -69,6 +69,7 @@ Here's a checklist of things you need to get going. We have a page with [[quick 
   - Biosafety Training
   - Blood Borne Pathogen Training
 - Get a lab coat and goggles from UCSF - [Instructions](https://ehs.ucsf.edu/ppe-fitting-appointments)
+- Get some space in the -20C freezers and the 4C fridge and/or the cold room.
 - Common equipment:
   - We share some equipment with our neighboring labs (PIs: Nevan Krogan, John Gordan, Klim Verba).
   - All of this equipment should be assumed to have been touched by gloves
@@ -81,6 +82,8 @@ Here's a checklist of things you need to get going. We have a page with [[quick 
   - Available at office.ucsf.edu in your browser. Login with UCSF SSO (Single Sign-On) (i.e. your UCSF id and email password)
   - To download office apps to your desktop, login to the browser version then in the Office 365 Home page you can use the "Install Office" drop-down menu.
   - [More instructions](https://it.ucsf.edu/service/office-365)
+- PyMOL: 
+  - we have a lab license for PyMOL. It can be found on guybrush (our lab server) at `/kortemmelab/shared/licenses`. To access guybrush, see [[Logging on to stuff: a comprehensive guide]].
 
 ## Kitchen Use
 - We share the kitchen common area with several other labs, so please be respectful of the space and clean up after yourself.
