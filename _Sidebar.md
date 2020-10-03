@@ -2,7 +2,7 @@
 [[How to use this wiki]]
 ***
 ### General
-- [[General Lab on-boarding]]
+- [[New member on-boarding]]
   - [[(old) Information for new lab members]]
 - [[Lab links]]
 - [[UCSF info (Dept. links, ID cards, etc)]]
