@@ -11,6 +11,7 @@
 - [[Lab contact list]]
 - [[Ordering Info]]
   - [[Fed-Ex Shipments How-To]]
+  - [[Capitol (Equipment) Purchases How To]]
 ***
 ### Wet Lab
 - [[Wet lab basics]]
