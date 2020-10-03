@@ -1,4 +1,4 @@
-[link text](../resources/)
+[link text](../resources/test.md)
 
 
 
