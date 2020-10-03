@@ -3,7 +3,10 @@ We're glad you're here. This page serves as a first-stop for new members, but it
 
 Table of Contents:
 
-[[New Member on boarding#Lab accounts]](test)
+[[Lab accounts|New Member on boarding#Lab accounts]]
+[[Lab accounts|New Member on boarding#Lab accounts]]
+
+[Arbitrary Link Text]()
 
 
 ## Lab accounts
