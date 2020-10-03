@@ -29,6 +29,6 @@
     - [[User account instructions]]
     - [[Knowledgebase “tickets” that shane wrote-up]]
   - [[Lab PCs]]
-  - [[Rosetta On-boarding]]
+  - [[Getting Started with Rosetta]]
     - [[Extra Rosetta tutorials/links]]
   - [[Computational Protocols and Documentation]]
