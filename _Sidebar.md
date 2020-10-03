@@ -10,6 +10,7 @@
   - [[Getting a replacement key for a desk in Byers]]
 - [[Lab contact list]]
 - [[Ordering Info]]
+  - [[Fed-Ex Shipments How-To]]
 ***
 ### Wet Lab
 - [[Wet lab basics]]
