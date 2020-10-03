@@ -1,0 +1,53 @@
+Last updated 03 Dec 2016
+
+- Negotiate a price and obtain a quote from the vendor/manufacturer.
+- Send Tanja a detailed list of the expenses and request formal approval.
+- Submit a BOE230M for signature by the BTS procurement department.
+  - Download the partial tax exemption form: https://www.boe.ca.gov/pdf/boe230m.pdf
+  - Enter the Vendor's name and address from the quote in the first two lines for Seller name and address.
+  - Select 2 (and/or potentially 3) from the numbered list.
+  - Under "Description of qualified tangible personal property purchased or leased", enter a brief description of the equipment being purchased.
+  - Email the form to Lisa Cabahug: Lisa.Cabahug [at] ucsf.edu or Bill Neely: Bill.Neely [at] ucsf.edu
+- Log in to Bearbuy using your myaccess ID.
+- Create at cart for your capitol purchase.
+  - '''For each line item''' on your quote fill out a Capitol Equipment form. (Note, it is easiest to fill out the form for one item, and then modify the top half for each successive line item.)
+    - On the Bearbuy home page, scroll down to and click on the "Capitol Equipment" form under the "Forms for Specific Purposes" heading.
+    - Search for the name of the supplier using the entry field at the top of the form.
+    - Describe the line item using the description in the quote. This will be in short form, so you should also write a long form (~1 full sentence) underneath.
+    - Record the part number from the line item in the entry field.
+    - Record the price and quantity of the line item. Be sure to calculate for any discounts.
+    - Indicate the HIPAA status of the supplier (most likely "No" in our case).
+    - Input your information for both the Delivery Information and Department Information (technical contact).
+    - Choose the appropriate responses for the two sets of check boxes in Selection Justification section.
+      - You will most likely want to select "Best price for product" and "Other products/services cannot provide proprietary/unique features, or combination/configuration".
+      - In the Additional Internal Comments section, write an explanation about how you negotiated a significant discount, how this equipment is necessary because of the quality of data it provides and how it integrates with the rest of our research methods and infrastructure, how it will allow us to reproduce collaborator experiments, etc.
+    - Attach the quote, Tanja's approval, and the BOE230M form as an '''external attachment''' on the form.
+      - This can also be done after the fact when editing the cart.
+    - For each line item, go back to the top of the form, select "Add to cart" from "Available Actions:" and click "Go".
+    - Edit the description, price, and part number for each line item and add them successively to the cart.
+  - Change the cart name to the following format: [1: lab code] [2: date] [3: your last name] [4: vendor]
+    - Example: KOR 2016-12-03 Thompson PerkinElmer
+  - Click "Update" to save the changes.
+  - Click "Proceed to check out".
+- Input financial and department information for the cart.
+  - Edit the "Procurement department" code field to 33403.
+  - Enter the grant information for the purchase.
+    - Click "Accounting codes" from the large blue arrow menu towards the top of the screen.
+    - Click the "Edit" button under "Accounting codes" header.
+    - Enter your speedtype from the grants approved by Tanja.
+      - If you are using resources from multiple grants, click the "add split" link on the bottom right of the popout (you may have to resize/move your window to see this), and fill out the information.
+      - You can split the cost based on percentages or explicit values per grant.
+  - Enter the custody code for the lab.
+    - Click on "Requisition" from the grey set of tabs (this tab is open by default).
+    - Click "Asset Management" from the grey submenu.
+    - Click the "Edit" button under "Accounting codes" header.
+    - Enter the lab "Custody Code" (5313) in the blank, and enter the numerical name for the expected location in the blank for "Asset location".
+      - Byers Hall is referred to as 3034, so the gel room would be 3034390A for example. You can also search by name.
+      - BTS can update the location later during the yearly inventory of capitol assets, so it is ok if this is tentative.
+    - Leave the tag number blank unless this purchase supplements a piece of equipment that is already in the lab with an assigned custody code.
+- Attach any documents that were not provided (the quote, Tanja's approval, and the BOE230M form) as "External Attachments" section from the large blue arrow menu toward the top of the screen.
+- Submit the cart to the BTS procurement department
+  - Click "Assign cart" from the large blue arrow menu toward the top of the screen.
+  - Assign the cart to Hubert Sylvester (save him to your profile to make ordering on Bearbuy easier -- not just for capitol purchases.)
+  - You will get some confirmation emails as the purchase proceed through various levels of approval. 
+- If you receive a notice that your cart has been returned, read the notice and correct the error before resubmitting.
