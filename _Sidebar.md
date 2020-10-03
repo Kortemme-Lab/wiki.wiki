@@ -5,13 +5,9 @@
 - [[Logging on to stuff: a comprehensive guide]]
 - [[New member on-boarding]]
   - [[(outdated) Information for new lab members]]
-- [[UCSF info (Dept. links, ID cards, etc)]]
-  - [[HR stuff (Time sheets, e.g.)]]
-  - [[Getting a replacement key for a desk in Byers]]
+- [[UCSF info (Dept. links, ID cards, HR, etc)]]
 - [[Lab contact list]]
 - [[Ordering Info]]
-  - [[Fed-Ex Shipments How-To]]
-  - [[Capitol (Equipment) Purchases How To]]
 ***
 ### Wet Lab
 - [[Wet lab basics]]
