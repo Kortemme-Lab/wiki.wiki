@@ -2,7 +2,7 @@
 ## Header
 
 ## Get notified about goings-on in lab
-- Get added to the Lab google group (email listserv), access to the Calendars, and added to the Slack. Links to all of these and more are at [[Lab links]].
+- Get added to the Lab google group (email listserv), access to the Calendars, and added to the Slack. Links to all of these and more are at [[Logging on to stuff: a comprehensive guide]].
 
 Some general things to do if you will be working in the wet lab
 - Please read [[Wet lab basics]], which explains our guidelines and general information on basic experimental procedures.
