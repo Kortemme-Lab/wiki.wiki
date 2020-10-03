@@ -1,6 +1,6 @@
 last updated Oct 10, 2020
 
-# Lab links
+## Quick links
 
 Here are quick links to the platforms we use. Further down are instructions on how to sign up/access
 
