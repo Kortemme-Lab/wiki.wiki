@@ -1,5 +1,8 @@
 Last updated 03 Oct 2020
 
+Some other useful pages:
+- [[Capitol (Equipment) Purchases How To]]
+- [[Fed-Ex Shipments How-To]]
 
 ## Can I order my item on Bearbuy?
 - **Office supplies** are different from **Lab supplies**. You cannot order office supplies using grant codes on Bearbuy. Office supply requests must be directed to our administrative assistant, Hilary Smith Mahon, and are paid for using departmental funding. If you're not sure whether something is an office supply, ask Joslyn Polzien.
