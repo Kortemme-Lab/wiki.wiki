@@ -1,7 +1,7 @@
 [[Home]]
 - [[General]]
   - [[General Lab on-boarding]]
-    - [[(old)Information for new lab members]]
+    - [[(old) Information for new lab members]]
   - [[Lab links: Calendars, Google group, Github, Slack]]
   - [[UCSF info (Dept. links, ID cards, etc)]]
     - [[HR stuff (Time sheets, e.g.)]]
