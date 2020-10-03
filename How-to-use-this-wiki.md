@@ -9,7 +9,7 @@ This wiki is housed within a private repository on our lab's GitHub - that means
 - More information on editing and adding pages to GitHub wikis [is available from GitHub](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages)
 
 ## How to write markdown
-- We recommend reading this to understand markdown syntax: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+- Here's a good resource for understanding markdown syntax: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 - Alternatively, you can write pages in other formatting languages, by changing the "Edit Mode" option in the toolbar when editing a page. The other options are:
   - AsciiDoc, Creole, MediaWiki, Org-mode, Pod, RDoc, Textile, and reStructuredText
 
