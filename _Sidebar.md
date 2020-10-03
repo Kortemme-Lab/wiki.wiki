@@ -5,7 +5,6 @@
 - [[Logging on to stuff: a comprehensive guide]]
 - [[New member on-boarding]]
   - [[(outdated) Information for new lab members]]
-- [[Lab links]]
 - [[UCSF info (Dept. links, ID cards, etc)]]
   - [[HR stuff (Time sheets, e.g.)]]
 - [[Lab contact list]]
