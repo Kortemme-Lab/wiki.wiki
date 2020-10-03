@@ -20,7 +20,8 @@
   - [[Freezer storage Google doc link and instructions]]
   - [[Plasmid Record Keeping]]
   - [[BTS Custody Codes]]
-- [[Experimental Protocols]]
+- [[Protocols]]
+- [[Buffers and Reagents]]
 - [[EHS/Safety/Disposal]]
 - [[Wet Lab Reproducibility]]
 ***
