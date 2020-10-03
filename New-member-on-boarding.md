@@ -79,13 +79,13 @@ Here's a checklist of things you need to get going. We have a page with [[quick 
 - Box: Unlimited Cloud File storage
   - [Instructions on how to access](https://it.ucsf.edu/service/cloud-storage-box)
   - Sync to your computer with [Box Drive](https://it.ucsf.edu/how-to/box-drive) or [Box Sync](https://it.ucsf.edu/how-to/box-sync). UCSF IT said they would be discontinuing support for Box Sync but that didn't happen when they said it would, so it might be fine to keep using. If you use Box Sync and they discontinue it, you won't lose any files, you'll just have to set up Box Drive to access your files on your computer. The files will remain safe in cloud storage.
-- Microsoft Office Products
+- Microsoft Office Products:
   - Available at office.ucsf.edu in your browser. Login with UCSF SSO (Single Sign-On) (i.e. your UCSF id and email password)
   - To download office apps to your desktop, login to the browser version then in the Office 365 Home page you can use the "Install Office" drop-down menu.
   - [More instructions](https://it.ucsf.edu/service/office-365)
 - PyMOL: 
   - we have a lab license for PyMOL. It can be found on guybrush (our lab server) at `/kortemmelab/shared/licenses`. To access guybrush, see [[Logging on to stuff: a comprehensive guide]].
-- Zoom: through UCSF, [Instructions on how to access](https://it.ucsf.edu/service/zoom-web-conferencing)
+- Zoom: enterprise version through UCSF, [Instructions on how to access](https://it.ucsf.edu/service/zoom-web-conferencing)
 
 ## Kitchen Use
 - We share the kitchen common area with several other labs, so please be respectful of the space and clean up after yourself.
