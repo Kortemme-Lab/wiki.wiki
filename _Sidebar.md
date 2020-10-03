@@ -18,6 +18,7 @@
 - [[Inventory instructions]]
   - [[Freezer storage Google doc link and instructions]]
   - [[Plasmid Record Keeping]]
+  - [[BTS Custody Codes]]
 - [[Experimental Protocols]]
 - [[EHS/Safety/Disposal]]
 ***
