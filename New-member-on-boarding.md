@@ -3,13 +3,22 @@ We're glad you're here. This page serves as a first-stop for new members, but it
 
 Table of Contents:
 
-[[Lab accounts|New Member on boarding#Lab accounts]] | [[Wet Lab |New Member on boarding#If you will be working in the wet lab]] | [[Getting around |New Member on boarding#Getting around SF and the Bay Area]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | [[sub |New Member on boarding#sub]] | 
+[[Lab accounts| New Member on boarding#Lab accounts]] | [[Wet Lab | New Member on boarding#If you will be working in the wet lab]] | [[Getting around | New Member on boarding#Getting around SF and the Bay Area]] |
 
 
 
-## Lab accounts
-- Get added to the google group (email listserv), google calendars, and the Slack. To find the lab member(s) responsible for these services, see [[Dry lab duties]]
-- 
+## Preliminaries
+For any of these that require account creation, see [[Dry lab duties]] to find the lab member(s) responsible for these services.
+- Get your email on our list-serv (managed by Google groups)
+- Get your email added to the lab Google calendars
+- Get your UCSF email added to the Kortemme Lab Box
+- Get added to the lab GitHub organization (github.com/Kortemme-Lab)
+  - consider adding an academic (.edu) address to your account and requesting your free upgrade to GitHub Pro (
+- Sign up for the lab Slack (not compulsory, but fun!)
+  - Internal network account created
+- Get a desk/bench and a PC assigned to you [[(if you want one)| Lab PCs]], For wet lab space, ask Tanja and Sunny. For dry lab space, feel free to take a spot that is not being used by others.
+- If you will be doing computational work, sign up for a [Wynton HPC cluster account](https://wynton.ucsf.edu/hpc/about/join.html)
+
 
 ## If you will be working in the wet lab
 - Please read [[Wet lab basics]], which explains our guidelines and general information on basic experimental procedures.
