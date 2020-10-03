@@ -11,7 +11,7 @@ Public Website (Weebly) | Tanja
 Guybrush | Lu, with sudo access for Lu, Rob, Connor
 Lab MySQL database | Rob, XingJie
 Ganon | Anum
-Lab Desktops | Group effort, see the wiki page [[Lab Desktop PCs]]
+Lab Desktops | Group effort, see the wiki page [[Lab PCs]]
 CrashPlan backup/other backup | Cody
 Backrub server | XingJie, Tanja
 
