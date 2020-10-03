@@ -1,3 +1,6 @@
+[link text](../resources/)
+
+
 
 = Intro =
 Welcome to the Kortemme Lab! ''Please add any information you think is useful here''
