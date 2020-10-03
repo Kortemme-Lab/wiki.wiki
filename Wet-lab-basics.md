@@ -31,6 +31,9 @@ You are part of a lab, so it is important to be a good lab citizen, clean up aft
 - Do not vortex enzyme tubes (this will kill the enzyme).
 - Only dispense enzymes with clean tips – you do not want to contaminate the enzyme tube with anything.
 - Anytime you centrifuge, all tubes need to be balanced. This is very important. Unbalanced centrifugation is damaging to the centrifuge and can become dangerous in certain cases. Balance everything.
+- Gel Imager: trays are in a drawer underneath the imager, please rinse and wipe dry with a paper towel after use.
+- NanoDrop: after use, please wipe the sample pedestal with a KimWipe wetted with deionized water, followed by a dry KimWipe. Then, fold up a KimWipe, place it on the pedestal, and carefully close the NanoDrop for storage in the "down" position.
+
 
 ### Location of certain items
 - All common enzymes are in the -20° C freezer in room 309C. You can find IPTG and DTT in 1mL aliquots (1M) in the same -20° C freezer.
