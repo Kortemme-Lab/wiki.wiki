@@ -14,6 +14,7 @@
 - [[Wet lab basics]]
 - [[Getting your own PPE]]
 - [[Wet lab duties]]
+- [[Wet Lab Clean-up]]
 - [[Chemical Inventory]]
 - [[Inventory instructions]]
   - [[Freezer storage Google doc link and instructions]]
