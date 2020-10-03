@@ -2,6 +2,7 @@
 [[How to use this wiki]]
 ***
 ### General
+- [[Logging on to stuff: a comprehensive guide]]
 - [[New member on-boarding]]
   - [[(outdated) Information for new lab members]]
 - [[Lab links]]
