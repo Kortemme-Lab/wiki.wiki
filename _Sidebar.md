@@ -11,7 +11,8 @@
 - [[Ordering Info]]
 ***
 ### Wet Lab
-- [[Wet lab on-boarding]]
+- [[Wet lab basics]]
+- [[Getting your own PPE]]
 - [[Wet lab duties]]
 - [[Inventory instructions]]
   - [[Freezer storage Google doc link and instructions]]
