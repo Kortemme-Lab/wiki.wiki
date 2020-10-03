@@ -42,7 +42,8 @@ You are part of a lab, so it is important to be a good lab citizen, clean up aft
 - Bacterial plates are kept in the cold room (4° C). Note that while the sleeves of the plates are labeled. Do not remove labels from the sleeves and confuse others. 
 
 ### Personal Safety equipment and training
-- Please wear lab coat and gloves while working at your bench. You need to wear eye protection if you are working with acids, bases and other hazardous chemicals. You need to do several safety training courses before you can start working in the lab. Please find the list of which classes you need to complete at [[New member on boarding]].
+- Please wear lab coat and gloves while working at your bench. You can get your own set by following the instructions at [[Getting your own PPE]]
+- You need to wear eye protection if you are working with acids, bases and other hazardous chemicals. You need to do several safety training courses before you can start working in the lab. Please find the list of which classes you need to complete at [[New member on boarding]].
 - You are responsible for keeping track of your safety training classes. So, please login in to UC Learning Center through UCSF MyAccess), go to Training/Training History and check when your courses are going to expire. If you have any expired courses, please go to Find a Course from the UC Center main page, find the course and click start. You will receive an email after successful completion of the course.
 
 ### Additional questions
