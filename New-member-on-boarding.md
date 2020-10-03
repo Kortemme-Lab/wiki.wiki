@@ -7,7 +7,7 @@ Table of Contents:
 [[ Group Activities | New Member on boarding#Group Activities]] | 
 [[ Wet Lab | New Member on boarding#If you will be working in the wet lab]] | 
 [[ Software | New Member on boarding#Software]] | 
-[[ Where is stuff around the lab | New Member on boarding#Where is stuff]] |
+[[ Where is stuff around the lab | New Member on boarding#Where is stuff around the lab]] |
 [[ Recycling | New Member on boarding#Recycling]] |
 [[ Getting around the area | New Member on boarding#Getting around SF and the Bay Area]]
 
