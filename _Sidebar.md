@@ -3,7 +3,7 @@
 ***
 ### General
 - [[New member on-boarding]]
-  - [[(old) Information for new lab members]]
+  - [[(outdated) Information for new lab members]]
 - [[Lab links]]
 - [[UCSF info (Dept. links, ID cards, etc)]]
   - [[HR stuff (Time sheets, e.g.)]]
