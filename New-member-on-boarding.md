@@ -101,9 +101,10 @@ Here are the locations of some common items:
   - In a drawer next to the desk furthest back on the left-hand-side of the dry lab
 - **First aid kit**: There are band-aids and other supplies in the wet lab in a drawer to the right of the milliQ water
 - **Flashlight**: In a drawer below the first aid kit
+- **Monitors and Computer cables**: In the back of the computational area. Take what you need for your desk! We have plenty.
+- **Dongles for use in conference rooms during lab meeting**: In a small drawer to the left of the pipetting robot.
 - **Lab phone**: There is a cordless phone for the lab located in the wet lab which can be used for local UCSF phone calls or for business calls. The number of this phone is 415-514-4307. To reach an outside line, dial '9' first, and use the full number including 1 (country code), e.g. 9-1-123-456-7890.
 - **Printer/Photocopier/Scanner**: in the kitchen common area. See connection instructions at [[Connecting to the Printer]]
-
 
 ## Recycling
 - Many types of waste can be recycled on-campus.
