@@ -1,8 +1,8 @@
-[link text](../resources/test.md)
-
+'''HEY! This page is super old, and came from the old wiki. We migrated it over in Oct 2020 because it had some useful stuff. Many of the links are to pages on the old wiki, which as of Oct 2020 is hosted on guybrush, and should still be available - you might need to ask around for the lab login if you don't have an account.'''
 
 
 = Intro =
+
 Welcome to the Kortemme Lab! ''Please add any information you think is useful here''
 
 == Campus Map ==
@@ -11,11 +11,11 @@ Welcome to the Kortemme Lab! ''Please add any information you think is useful he
 
 == Wet / Experimental lab guidelines ==
 
-If you will be working in the wet lab, please read [[Media:Experimental_Kortemme_Lab.pdf|this document]] which explains our guidelines and general information on basic experimental procedures. Please also read the [[Media:safety_training_for_new_members.pdf|safety training for new members]]. This is the list of safety courses that new members need to take BEFORE they start working in the lab. Before doing any safety training, new lab members need to request an RIO account. To do so, follow [[Media:Requesting_RIO_account.pdf|these instructions]].
+If you will be working in the wet lab, please read [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Safety_training_for_new_members.pdf this document] which explains our guidelines and general information on basic experimental procedures. Please also read the [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Experimental_Kortemme_Lab.pdf safety training for new members]. This is the list of safety courses that new members need to take BEFORE they start working in the lab. Before doing any safety training, new lab members need to request an RIO account. To do so, follow [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Requesting_RIO_account.pdf these instructions].
 
-You should also read about [[Media:plasmid_record_keeping.pdf|how plasmid record keeping works in the lab]] which is particularly important if your plasmid is going to be published.
+You should also read about [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Plasmid_record_keeping.pdf how plasmid record keeping works in the lab] which is particularly important if your plasmid is going to be published.
 
-Follow [[Media:lab_coat_instructions_kortemmelab.pdf|these instructions]] to get a lab coat (and goggles) from UCSF.
+Follow [https://github.com/Kortemme-Lab/wiki/blob/main/resources/Lab_coat_instructions_kortemmelab.pdf these instructions] to get a lab coat (and goggles) from UCSF.
 
 
 
@@ -80,14 +80,14 @@ Here are a few things you may want / will need to get set up for the lab:
 * Get a QB3 account to access the cluster [contact Aileen Paterson]
 * Add your laptop to our backup system
 * Ask to be added to the Google group (kortemmelab@googlegroups.com)
-* Get set up with our internal [[Lab_git_repository|git]] repository
+* Get set up with our internal [https://guybrush.ucsf.edu/html/wiki/index.php/Lab_git_repository git] repository
 * Ask for the Rosetta wiki username/password
 
 We use single sign-on for many of our IT services. Your network account username and password will also work for the wiki and for many of our internal websites. The git repository is based on ssh keys access like GitHub.
 
 Except where noted, ask Shane to set these up (or Kyle, Ming, or Ryan if Shane is out of the lab).
 
-There is more information about our IT setup, including disk quotas, [[IT Information | here]] as well as our [http://albana.ucsf.edu/backrub/cgi-bin/rosettaweb.py?query=admin stats page] (click on the Admin button).
+There is more information about our IT setup, including disk quotas, [https://guybrush.ucsf.edu/html/wiki/index.php/IT_Information here] as well as our [http://albana.ucsf.edu/backrub/cgi-bin/rosettaweb.py?query=admin stats page] (click on the Admin button).
 
 == Email client setup ==
 
@@ -156,7 +156,7 @@ It is useful to install [http://www.rosettacommons.org/manuals/archive/rosetta3.
 * The optional SCons flags --max-drift=1 and --implicit-deps-unchanged can considerably speed up builds. The first flag causes MD5 checksums to be cached and reused in successive SCons calls which avoids the checksum overhead. The second flag should only be used if you have not altered the code such that the implicit dependencies have changed. See [http://www.scons.org/wiki/GoFastButton here] for more details. For example, this command will generally do a fast build using 8 cores:
  ./scons.py --max-drift=1 --implicit-deps-unchanged -j8
 
-* Another useful flag is extras=mysql which enables writing structure information to a database. This is covered in more detail [[FeaturesDatabase|here]].
+* Another useful flag is extras=mysql which enables writing structure information to a database. This is covered in more detail [https://guybrush.ucsf.edu/html/wiki/index.php/FeaturesDatabase here].
 
 More examples can be found in the [http://www.rosettacommons.org/manuals/archive/rosetta3.4_user_guide/d8/df1/build.html Rosetta manual].
 
@@ -168,7 +168,7 @@ To build Rosetta on a Mac, you'll need to install Xcode, which includes the "Dev
 
 ==== Building Rosetta on the cluster ====
 
-* Read [[https://kortemmelab.ucsf.edu/wiki/index.php/GitHub/GitLab_Access_from_the_Cluster this guide]] on how to setup a Rosetta checkout on the cluster
+* Read [https://kortemmelab.ucsf.edu/wiki/index.php/GitHub/GitLab_Access_from_the_Cluster this guide] on how to setup a Rosetta checkout on the cluster
 * Compilation should not be done on chef or sous. One option is to ssh from chef/sous into iqint and then compile from there.
 * iqint is used by many people for interactive testing and compilation so we should play nice when compiling. The machine has 16 cores (run 'cat /proc/cpuinfo') so a full release build can be kicked off with:
  ./scons.py bin mode=release -j8
@@ -195,7 +195,7 @@ Hopefully you will now be able to install PyRosetta based on the instructions in
 
 You should read this part of the Rosetta user guide: [http://www.rosettacommons.org/manuals/archive/rosetta3.3_user_guide/ Things you need to know before running Rosetta].
 
-You can also take a look at our collection of [[Common Rosetta command lines]].
+You can also take a look at our collection of [Common Rosetta command lines https://guybrush.ucsf.edu/html/wiki/index.php/Common_Rosetta_command_lines].
 
 === Adding third party code/libraries/data to Rosetta or our repository ===
 
@@ -299,11 +299,11 @@ If you have any questions on how to use the cluster, feel free to ask. There are
 
 == Lab meeting notifications ==
 
-The [[Lab Meetings]] are posted on this wiki. You can also sign up to them by email. There are three mailing lists - daily (email sent on the day of a meeting), weekly (an email of the meetings for the week sent on Monday), and update (emails sent when the list of meetings changes). Ask the administrator to add you onto any lists you wish to join.
+The [https://guybrush.ucsf.edu/html/wiki/index.php/Lab_Meetings Lab Meetings] are posted on this wiki. You can also sign up to them by email. There are three mailing lists - daily (email sent on the day of a meeting), weekly (an email of the meetings for the week sent on Monday), and update (emails sent when the list of meetings changes). Ask the administrator to add you onto any lists you wish to join.
 
 We also have a Google Calendar with the lab meetings. Again, ask the admin for an invitation. iCal can also be set up similarly.
 
-In addition to the regular lab meetings and [[Journal Club meetings]], we have [[DeGrado lab joint meetings|joint meetings with the DeGrado group]] as well as [[Rosetta development meetings]]. To get updates about the Rosetta meetings, add your name and email address to the corresponding wiki page.
+In addition to the regular lab meetings and [https://guybrush.ucsf.edu/html/wiki/index.php/Journal_Club_meetings Journal Club meetings], we have [https://guybrush.ucsf.edu/html/wiki/index.php/DeGrado_lab_joint_meetings DeGrado lab joint meetings] as well as [https://guybrush.ucsf.edu/html/wiki/index.php/Rosetta_development_meetings Rosetta development meetings]. To get updates about the Rosetta meetings, add your name and email address to the corresponding wiki page.
 
 == UCSF Cloud storage ==
 
@@ -362,7 +362,7 @@ If you want to pick up some groceries (e.g. Safeway (B) or Whole Foods (D)) or g
 
 == Public transport ==
 
-The [http://www.sfmta.com/cms/home/sfmta.php San Francisco Muni] website can be used to easily plan trips within the city and some surrounding areas. There is a [[Media:Ucsf-mission-bay-8-16.pdf|Muni Light Rail Station]] just past Gene Friend Way for the K/T downtown metro line.
+The [http://www.sfmta.com/cms/home/sfmta.php San Francisco Muni] website can be used to easily plan trips within the city and some surrounding areas. There is a Muni Light Rail Station just past Gene Friend Way for the K/T downtown metro line.
 
 If you prefer to bike around but want to stick to bike lanes, the [http://www.sfbike.org/download/map.pdf San Francisco Bike Map] is very useful. If you want to avoid the many hills of the city, try using the [http://amarpai.com/bikemap/ SF Bicycle Route Planner] to plan your route.
 
@@ -454,8 +454,6 @@ Many types of waste can be recycled on-campus. The [http://sustainability.ucsf.e
 * Can be recycled in the vending machine room on the 3rd floor of Genentech Hall.
 
 == ATMs ==
-
-Check the [[Media:Ucsf-mission-bay-8-16.pdf|map]] for locations.
 
 Genentech Hall Lobby (inside the west main entrance to Genentech Hall, opposite the seminar room):
 * Golden 1
