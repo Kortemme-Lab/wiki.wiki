@@ -1,4 +1,5 @@
 ### [[Home]]
+[[How to use this wiki]]
 ***
 ### General
 - [[General Lab on-boarding]]
