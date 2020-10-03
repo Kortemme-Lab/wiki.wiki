@@ -1,4 +1,4 @@
-'''HEY! This page is super old, and came from the old wiki. We migrated it over in Oct 2020 because it had some useful stuff. Many of the links are to pages on the old wiki, which as of Oct 2020 is hosted on guybrush, and should still be available - you might need to ask around for the lab login if you don't have an account.'''
+'''HEY! This page is super old, and came from the old wiki. We migrated it over in Oct 2020 because it had some useful stuff. Many of the links are to pages on the old wiki, which is hosted on guybrush (again as of Oct 2020), and should still be available - you might need to ask around for the lab login if you don't have an account.'''
 
 
 = Intro =
