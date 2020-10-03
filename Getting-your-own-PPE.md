@@ -1,5 +1,6 @@
 ### Instructions for getting a lab coat and goggles from UCSF
-As of Oct 20 2020, instructions for obtaining a lab coat were explained [here](https://ehs.ucsf.edu/ppe-fitting-appointments). Additional information on the PPE program, including an FAQ section, can be found [here](https://ehs.ucsf.edu/personal-protective-equipment-program).
+- https://ehs.ucsf.edu/ppe-fitting-appointments). 
+- https://ehs.ucsf.edu/personal-protective-equipment-program).
 
 Steps:
 1. Ask the Safety Officer to add you to the lab’s roster through RIO.
