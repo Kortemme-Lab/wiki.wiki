@@ -14,7 +14,8 @@ This wiki is housed within a private repository on our lab's GitHub - that means
   - use `-` for bullet points. You can add spaces before them to indent.
   - use `[text](link)` to link somewhere, like another website.
   - use `[[page-name]]` to link to another page on the wiki, and `[[page-name#section-name]]` to link to a specific section.
-- Here's a good resource for understanding markdown syntax: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+  - use backticks ``` `text` ``` to get monospaced text with a gray background. Great for adding code. You can also make code/text blocks by using three backticks ` ```text over many lines ``` `
+- Here's a more comprehensive resource for understanding markdown syntax: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 - Alternatively, you can write pages in other formatting languages, by changing the "Edit Mode" option in the toolbar when editing a page. The other options are:
   - AsciiDoc, Creole, MediaWiki, Org-mode, Pod, RDoc, Textile, and reStructuredText
 
