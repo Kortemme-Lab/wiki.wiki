@@ -1,10 +1,12 @@
-''Please add any information you think is useful here''
 
-= Campus Map = 
+= Intro =
+Welcome to the Kortemme Lab! ''Please add any information you think is useful here''
 
-[[Media:Ucsf-mission-bay-8-16.pdf|Here]] is a copy of the campus map.
+== Campus Map ==
 
-= Wet / Experimental lab guidelines =
+[http://kortemmelab.ucsf.edu/directions.html Here] is a copy of the campus map.
+
+== Wet / Experimental lab guidelines ==
 
 If you will be working in the wet lab, please read [[Media:Experimental_Kortemme_Lab.pdf|this document]] which explains our guidelines and general information on basic experimental procedures. Please also read the [[Media:safety_training_for_new_members.pdf|safety training for new members]]. This is the list of safety courses that new members need to take BEFORE they start working in the lab. Before doing any safety training, new lab members need to request an RIO account. To do so, follow [[Media:Requesting_RIO_account.pdf|these instructions]].
 
