@@ -2,7 +2,7 @@ last updated Oct 3, 2020
 
 ## Quick links
 
-Here are quick links to the platforms we use. Further down are instructions on how to sign up/access
+Here are quick links to the platforms we use. Further down are (will be) instructions on how to sign up/access
 
 - [Lab GitHub](https://github.com/Kortemme-Lab), which hosts this wiki
 - [Google groups](https://groups.google.com/forum/#!forum/kortemmelab), which is our email list service
