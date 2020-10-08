@@ -11,4 +11,4 @@ Here are quick links to the platforms we use. Further down are (will be) instruc
 - [Slack](https://kortemmelab.slack.com)
 - [Public lab website](http://kortemmelab.ucsf.edu/)
 - [Internal lab website](https://guybrush.ucsf.edu/local/)
-- [Old wiki](https://guybrush.ucsf.edu/html/wiki/index.php/Main_Page)
+- [Old wiki](https://guybrush.ucsf.edu/html/wiki/index.php/Main_Page), a Mediawiki currently hosted on guybrush
