@@ -4,7 +4,7 @@
 ### General
 - [[Logging on to stuff: a comprehensive guide]]
 - [[New member on-boarding]]
-  - [[(outdated) Information for new lab members]]
+  - [[Outdated information for new lab members]]
 - [[UCSF info (Dept. links, ID cards, HR, etc)]]
 - [[Reimbursements]]
 - [[Lab contact list]]
