@@ -23,6 +23,7 @@
 - [[Protocols]]
 - [[Buffers and Reagents]]
 - [[EHS/Safety/Disposal]]
+- [[FPLC Deli Case defrosting instructions]]
 - [[Wet Lab Reproducibility]]
 ***
 ### Dry Lab
