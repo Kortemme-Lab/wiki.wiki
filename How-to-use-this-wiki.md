@@ -31,3 +31,20 @@ Anyone with access to the wiki can export a local copy of all pages by cloning t
 git clone https://github.com/Kortemme-Lab/wiki.wiki.git
 ```
 You might need to confirm your GitHub account password, which verifies that you have permission to download the wiki pages.
+
+## How to add images to the wiki
+
+To add an image, it needs to have a URL. Here is an example:
+
+```
+![](https://github.com/Kortemme-Lab/wiki/blob/main/images/rosetta_logo.png)
+```
+![](https://github.com/Kortemme-Lab/wiki/blob/main/images/rosetta_logo.png)
+
+If you would like to upload a new image, you can do so by storing it in this repository's `images` folder (https://github.com/Kortemme-Lab/wiki/tree/main/images)
+- Navigating to `<> Code` in the toolbar
+- Click on the images folder
+- Click on `Add file` > `Upload files`
+- Drag your file into the box, then click on `Commit changes` once it is finished uploading
+- Return to the images folder, and click on the filename of your image, this will open it in the tab
+- Copy the URL 
