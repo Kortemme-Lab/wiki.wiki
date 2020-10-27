@@ -25,13 +25,6 @@ This wiki is housed within a private repository on our lab's GitHub - that means
 - When searching, GitHub automatically shows results from code in this repository first - this is not what you want. You should select "Wikis" from the left-hand sidebar to get results from wiki pages.
 - Advanced search terms are described [here](https://docs.github.com/en/free-pro-team@latest/github/searching-for-information-on-github/searching-wikis)
 
-## How to download this wiki
-Anyone with access to the wiki can export a local copy of all pages by cloning the wiki. From a command line terminal, with git installed, type the following: 
-```
-git clone https://github.com/Kortemme-Lab/wiki.wiki.git
-```
-You might need to confirm your GitHub account password, which verifies that you have permission to download the wiki pages.
-
 ## How to add images to the wiki
 
 To add an image, it needs to have a URL. Here is an example:
@@ -51,3 +44,11 @@ Full instructions:
 - Return to the images folder, and click on the filename of your image, this will open it in the tab
 - Copy the URL 
 - On the page where you want to insert the image, type `![](<URL>)`
+
+
+## How to download this wiki
+Anyone with access to the wiki can export a local copy of all pages by cloning the wiki. From a command line terminal, with git installed, type the following: 
+```
+git clone https://github.com/Kortemme-Lab/wiki.wiki.git
+```
+You might need to confirm your GitHub account password, which verifies that you have permission to download the wiki pages.
