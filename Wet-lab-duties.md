@@ -1,6 +1,6 @@
 # Wet Lab Duties
 
-## Milli-Q Cleaning/Upkeep
+## Milli-Q Upkeep
 
 - Manual is in this GitHub repository, [here](https://github.com/Kortemme-Lab/wiki/blob/main/resources/manuals/milli-q-user-guide.pdf)
 - Sometimes the machine says it needs sanitisation, this is described on p. 22-23 of the manual.
