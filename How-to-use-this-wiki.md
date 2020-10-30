@@ -37,7 +37,7 @@ To add an image, it needs to have a URL. Here is an example:
 If you would like to upload a new image, you can do so by storing it in this repository's `images` folder (https://github.com/Kortemme-Lab/wiki/tree/main/images)
 
 Full instructions:
-- Navigate to `<> Code` in the toolbar
+- Navigate to `< > Code` in the toolbar
 - Click on the images folder
 - Click on `Add file` > `Upload files`
 - Drag your file into the box, then click on `Commit changes` once it is finished uploading
