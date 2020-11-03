@@ -11,7 +11,7 @@ Steps:
 6. Dry the plates 10-20 min at least. Can speed up by placing plates lid-off in a laminar flow or beside a lit flame.
 7. Incubate
 
-## LiAc Transformation
+## Yeast Transformation with LiAc
 
 ### Prepping for Yeast Transformation 
 1. Start a 5 ml cell culture by transferring 5 ml of yeast media (e.g. YPD) into glass conical tube(s) and inoculating the conical tube(s) with a single colony
