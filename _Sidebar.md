@@ -21,6 +21,7 @@
   - [[Plasmid Record Keeping]]
   - [[BTS Custody Codes]]
 - [[Protocols]]
+- [[Protease Susceptibility Assay with Yeast Display]]
 - [[Buffers and Reagents]]
 - [[EHS/Safety/Disposal]]
 - [[FPLC Deli Case defrosting instructions]]
