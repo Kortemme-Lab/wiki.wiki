@@ -1,3 +1,9 @@
+Dimensions of FPLC in inches: (width x depth x height)
+- FPLC: 21 x 18 x 23
+- FPLC with bottles on top, syringe in injector, and columns on the left hand side: 28 x 24 x 29
+- Fraction collector, door closed: 15 x 23 x 12
+- Fraction collector, door open: 15 x 32.5 x 12
+
 Our current deli case is: https://www.truemfg.com/NA/Products/Glass-Door-Merchandisers/GDM-41-HC-LD
 
 If we want to go a little bigger, still with two doors we can get:
