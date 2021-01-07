@@ -37,4 +37,5 @@
   - [[Getting Started with Rosetta]]
     - [[Install PyRosetta]]
     - [[Extra Rosetta tutorials/links]]
+    - [[Useful pyrosetta snippets]]
   - [[Computational Protocols and Documentation]]
