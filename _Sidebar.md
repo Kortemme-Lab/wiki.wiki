@@ -35,5 +35,6 @@
     - [[Knowledgebase “tickets” that shane wrote-up]]
   - [[Lab PCs]]
   - [[Getting Started with Rosetta]]
+    - [[Install PyRosetta]]
     - [[Extra Rosetta tutorials/links]]
   - [[Computational Protocols and Documentation]]
