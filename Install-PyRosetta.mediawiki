@@ -48,7 +48,7 @@ On the QB3 cluster, you need to tell the python libraries for the binder. Here i
 <pre>
 $ cd path_to_rosetta/main/source/src/python/PyRosetta 
 $ source /opt/rh/llvm-toolset-7/enable
-$ ./build.py -j 4 --compiler clang --python-include-dir /netapp/home/xingjiepan/.local/include/python2.7 --python-lib /netapp/home/xingjiepan/.local/lib/python2.7 --type Release -p path_to_store_the_pacakge
+$ ./build.py -j 4 --compiler clang --python-include-dir /wynton/home/kortemme/username/.local/include/python2.7 --python-lib /wynton/home/kortemme/username/.local/lib/python2.7 --type Release -p path_to_store_the_pacakge
 $ cd path_to_store_the_pacakge/setup
 $ python setup.py build
 $ python setup.py install
@@ -60,7 +60,7 @@ On the QB3 cluster, you need to tell the python libraries for the binder. Here i
 <pre>
 $ cd path_to_rosetta/main/source/src/python/PyRosetta 
 $ source /opt/rh/devtoolset-4/enable
-$ ./build.py -j 4 --compiler gcc --python-include-dir /netapp/home/xingjiepan/.local/include/python2.7 --python-lib /netapp/home/xingjiepan/.local/lib/python2.7 --type Release -p path_to_store_the_pacakge
+$ ./build.py -j 4 --compiler gcc --python-include-dir /wynton/home/kortemme/username/.local/include/python2.7 --python-lib /wynton/home/kortemme/username/.local/lib/python2.7 --type Release -p path_to_store_the_pacakge
 $ cd path_to_store_the_pacakge/setup
 $ python setup.py build
 $ python setup.py install
@@ -75,7 +75,7 @@ $ ssh dev1
 $ wget https://cmake.org/files/v3.9/cmake-3.9.6.tar.gz
 $ tar -xzf cmake-3.9.6.tar.gz
 $ cd cmake-3.9.6
-$ ./boostrap --prefix=/netapp/home/krivacic/cmake
+$ ./boostrap --prefix=/wynton/home/kortemme/krivacic/cmake
 $ make
 $ make install
 </pre>
