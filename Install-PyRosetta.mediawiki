@@ -54,7 +54,9 @@ $ python setup.py build
 $ python setup.py install
 </pre>
 
-Note: The following instructions are depreciated. Compiling with GCC does not seem to work on Wynton. Try the above instructions first.
+
+
+Note: The following instructions are depreciated. Compiling with GCC does not seem to work on Wynton. Try the above instructions first. (However, do skip to the "Some things to try..." section if the above instructions do not work.)
 
 On the QB3 cluster, you need to tell the python libraries for the binder. Here is my example. You may point to your own libraries:
 <pre>
