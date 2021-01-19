@@ -6,6 +6,7 @@
 - [[New member on-boarding]]
   - [[Outdated information for new lab members]]
 - [[UCSF info (Dept. links, ID cards, HR, etc)]]
+  - [[UCSF Seminars]]
 - [[Reimbursements]]
 - [[Lab contact list]]
 - [[Ordering Info]]
