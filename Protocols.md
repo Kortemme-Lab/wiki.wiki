@@ -104,8 +104,8 @@ Seg. | # Cycles | Temp (&deg;C) | Duration | Note
 --- | --- | --- | --- | ---
 1 | 1  | 98 | 30 sec | Denature template
 2 | 25 | 98 | 10 sec | 
-- | - | T<sub>a</sub> | 10-30 sec | 
-- | - | 72 | variable | 20-30 sec/kbp (< 6 kb) or 40-50 sec/kb (> 6 kb)
+ |  | T<sub>a</sub> | 10-30 sec | 
+ |  | 72 | variable | 20-30 sec/kbp (< 6 kb) or 40-50 sec/kb (> 6 kb)
 3 | 1 | 72 | 2 min | Final extension
 4 | 1 | 4-10 | Hold |
 
