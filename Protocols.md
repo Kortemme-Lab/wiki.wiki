@@ -76,3 +76,52 @@ H2O              | 7
   - Ta, 30s
   - 72C, 60s
 - 72C, 2m
+
+## Introducing insertions/deletions using Q5 master mix
+
+*Lu Hong*
+
+*2021/02/05*
+
+1. Design your primers using the [`NEBaseChanger`](http://nebasechanger.neb.com/#). Note the provided annealing temperature T<sub>a</sub> in particular.
+   * For deletion, the program will design primers that linearize your plasmid, excluding the region to be deleted; for insertion, the insert will be attached to the 5' end of the forward primer (for ≤ 6 nt inserts) or split between the 5' ends of both primers (for > 6 nt inserts). The insertion length is limited by primer synthesis.
+   * The basic idea is to generate a correct linear sequence using PCR, and then blunt-end ligate with a kinase and ligase.
+   * More explanation is provided in the Q5 Site-Directed Mutagenesis Kit [product information page](https://www.neb.com/products/e0554-q5-site-directed-mutagenesis-kit#Product%20Information).
+
+2. Set up the reaction mixture (see also [this page](https://www.neb.com/protocols/2013/01/26/q5-site-directed-mutagenesis-kit-quick-protocol-e0554) and [this page](https://www.neb.com/protocols/2012/08/30/protocol-for-q5-hot-start-high-fidelity-2x-master-mix-m0494)); bring the total volume to 25 &mu;L with nuclease-free water (ddH<sub>2</sub>O is sufficient in practice).
+   * For a 4-5 kb plasmid, I usually use 10 ng of template. It may be necessary to setup a concentration gradient to optimize the condition for new plasmids.
+
+Component | Target
+--- | ---
+Q5 2x master mix (NEB catalog # M0494S) | 1x
+Forward primer | 0.5 &mu;M
+Reverse primer | 0.5 &mu;M
+Template DNA | 1-25 ng
+
+3. Set up the PCR reaction
+
+Seg. | # Cycles | Temp (&deg;C) | Duration | Note
+--- | --- | --- | --- | ---
+1 | 1  | 98 | 30 sec | Denature template
+2 | 25 | 98 | 10 sec | 
+- | - | T<sub>a</sub> | 10-30 sec | 
+- | - | 72 | variable | 20-30 sec/kbp (< 6 kb) or 40-50 sec/kb (> 6 kb)
+3 | 1 | 72 | 2 min | Final extension
+4 | 1 | 4-10 | Hold |
+
+4. Set up the KLD (kinase-ligase-DpnI) reaction; incubate at 37 &deg;C for 30 min.
+    * NEB also sells premade KLD enzyme mix (catalog # M0554S), which claims to require only a 5 min incubation at room temperature.
+    * Optionally, heat inactivate the reaction by incubating at 65 &deg;C for 20 minutes; not necessary for immediate transformation.
+
+Component | Volume (&mu;L) | Note
+--- | --- | ---
+PCR product | 2 | No cleanup necessary
+DpnI (20 U/&mu;L) | 2 | NEB catalog # R0176S
+T4 PNK (10 U/&mu;L) | 1 | NEB catalog # M0201L (als see [this page](https://www.neb.com/protocols/0001/01/01/non-radioactive-phosphorylation-with-t4-pnk-or-pnk3-phosphatase-minus))
+T4 DNA ligase (400 U/&mu;L) | 1 | NEB catalog # M0202L
+10x T4 DNA ligase buffer | 1 | contains 10 mM ATP; NEB catalog # B0202S
+ddH<sub>2</sub>O | 3 |
+
+5. Transformation.
+    * Because the PCR amplification is geometric, a successful PCR should results in relatively high transformation efficiency.
+    * Following this protocol will still give you some colonies with the WT plasmid. As such I usually pick 4 colonies for sequencing.
