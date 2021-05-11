@@ -130,24 +130,25 @@ ddH<sub>2</sub>O | 3 |
 ## Gibson assembly mix instructions
 
 - Protocol for making homemade gibson assembly mix (AKA isothermal assebbly reaction mix). Ming previously prepared it, and for many years in the Kortemme Lab everyone was using it.
-- uploaded by Chris M, 20210511
+- Paper: Gibson, D. G., Young, L., Chuang, R. Y., Venter, J. C., Hutchison, C. A., & Smith, H. O. (2009). Enzymatic assembly of DNA molecules up to several hundred kilobases. Nature methods, 6(5), 343-345. https://www.nature.com/articles/nmeth.1318
+
 
 ### 5x isothermal assembly reaction buffer (assemble on ice):
 
-Reagents:
-
+- Reagents:
+    
     From the paper | Actually used
     -------------- | -------------
     3 ml 1 M Tris-HCI pH 7.5 | 3 ml 1 M Tris-HCI pH 7.5 
-    150 ul 2M MgCl2          | 300 ul 1 M MgCl2
-    60 ul 100 mM dGTP        | 600 ul 10 mM each dNTP
-    60 ul 100 mM dCTP        |
-    60 ul 100 mM dTTP        |
-    60 ul 100 mM dATP        |
-    300 ul 1M DTT 300 ul     | 1M DTT
-    1.5 g PEG-8000           | 1.5 g PEG-8000
-    300 ul 100 mM NAD        | 20 mg NAD 25
-    ddH2O to 6 ml            | ddH2O to 6 ml
+    150 ul 2M MgCl2| 300 ul 1 M MgCl2
+    60 ul 100 mM dGTP | 600 ul 10 mM each dNTP
+    60 ul 100 mM dCTP |
+    60 ul 100 mM dTTP |
+    60 ul 100 mM dATP |
+    300 ul 1M DTT 300 ul | 1M DTT
+    1.5 g PEG-8000 | 1.5 g PEG-8000
+    300 ul 100 mM NAD | 20 mg NAD 25
+    ddH2O to 6 ml | ddH2O to 6 ml
     
 - Prepare 320 ul aliquots (18), label these "5X isotherm buffer", and freeze (leave one to make assembly mix)
 
