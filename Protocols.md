@@ -132,7 +132,7 @@ ddH<sub>2</sub>O | 3 |
 - Protocol for making homemade gibson assembly mix (AKA isothermal assebbly reaction mix). Ming previously prepared it, and for many years in the Kortemme Lab everyone was using it.
 - uploaded by Chris M, 20210511
 
-## 5x isothermal assembly reaction buffer (assemble on ice):
+### 5x isothermal assembly reaction buffer (assemble on ice):
 
 Reagents:
 
@@ -151,7 +151,7 @@ Reagents:
     
 - Prepare 320 ul aliquots (18), label these "5X isotherm buffer", and freeze (leave one to make assembly mix)
 
-## isothermal assembly mix
+### isothermal assembly mix
 
 - To one 320 ul aliquot of buffer, add:
 
