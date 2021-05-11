@@ -125,3 +125,42 @@ ddH<sub>2</sub>O | 3 |
 5. Transformation.
     * Because the PCR amplification is geometric, a successful PCR should results in relatively high transformation efficiency.
     * Following this protocol will still give you some colonies with the WT plasmid. As such I usually pick 4 colonies for sequencing.
+
+
+## Gibson assembly mix instructions
+
+- Protocol for making homemade gibson assembly mix (AKA isothermal assebbly reaction mix). Ming previously prepared it, and for many years in the Kortemme Lab everyone was using it.
+- uploaded by Chris M, 20210511
+
+## 5x isothermal assembly reaction buffer (assemble on ice):
+
+Reagents:
+
+    From the paper | Actually used
+    -------------- | -------------
+    3 ml 1 M Tris-HCI pH 7.5 | 3 ml 1 M Tris-HCI pH 7.5 
+    150 ul 2M MgCl2          | 300 ul 1 M MgCl2
+    60 ul 100 mM dGTP        | 600 ul 10 mM each dNTP
+    60 ul 100 mM dCTP        |
+    60 ul 100 mM dTTP        |
+    60 ul 100 mM dATP        |
+    300 ul 1M DTT 300 ul     | 1M DTT
+    1.5 g PEG-8000           | 1.5 g PEG-8000
+    300 ul 100 mM NAD        | 20 mg NAD 25
+    ddH2O to 6 ml            | ddH2O to 6 ml
+    
+- Prepare 320 ul aliquots (18), label these "5X isotherm buffer", and freeze (leave one to make assembly mix)
+
+## isothermal assembly mix
+
+- To one 320 ul aliquot of buffer, add:
+
+    Volume | Reagent
+    ------ | -------
+    1.2 ul | T5 Exonuclease
+    20 ul  | Phusion polymerase (NOT HOTSTART)
+    160 ul | Taq ligase 
+    700 ul | ddH2O
+
+- Prepare 15 ul aliquots (-80) on ice in PCR tubes and store at -20C. 
+- These should be good for up to a ~1 year. 
