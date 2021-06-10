@@ -1,3 +1,12 @@
+Protocols on this page:
+
+- [Spotting yeast from liquid culture on a plate.](#spotting-yeast-from-liquid-culture-on-a-plate)
+- [Yeast Transformation with LiAc](#yeast-transformation-with-liac)
+- [Yeast Colony PCR](#yeast-colony-pcr)
+- [Introducing insertions/deletions using Q5 master mix](#introducing-insertionsdeletions-using-q5-master-mix)
+- [Gibson assembly mix prep](#gibson-assembly-mix-prep)
+- [RbCl Competent Cell Prep](#rbcl-competent-cell-prep)
+
 ## Spotting yeast from liquid culture on a plate.
 - PCRs of yeast DNA (genomic or plasmid) work best from colonies. If your yeast is already on a plate, skip to (2).
 - adapted from [Buratowski Lab Wiki](http://tfiib.med.harvard.edu/wiki/index.php/Spot_Testing_S._cerevisiae)
@@ -46,7 +55,7 @@ Steps:
     - NOTE: Do not need to plate all of the cells, a quarter or a sixth is plenty.
 17. After 3 days have elapsed, proceed to Yeast Colony PCR. 
 
-## Colony PCR
+## Yeast Colony PCR
 - according to Tina, "the trick for good colony PCR with yeast is fresh yeast that is not overgrown and has never been in the fridge"
 
 ### Steps:
@@ -127,7 +136,7 @@ ddH<sub>2</sub>O | 3 |
     * Following this protocol will still give you some colonies with the WT plasmid. As such I usually pick 4 colonies for sequencing.
 
 
-## Gibson assembly mix instructions
+## Gibson assembly mix prep
 
 - Protocol for making homemade gibson assembly mix (AKA isothermal assebbly reaction mix). Ming previously prepared it, and for many years in the Kortemme Lab everyone was using it.
 - Paper: Gibson, D. G., Young, L., Chuang, R. Y., Venter, J. C., Hutchison, C. A., & Smith, H. O. (2009). Enzymatic assembly of DNA molecules up to several hundred kilobases. Nature methods, 6(5), 343-345. https://www.nature.com/articles/nmeth.1318
@@ -165,3 +174,47 @@ ddH<sub>2</sub>O | 3 |
 
 - Prepare 15 ul aliquots (-80) on ice in PCR tubes and store at -20C. 
 - These should be good for up to a ~1 year. 
+
+## RbCl Competent cell prep
+
+Tina shared this [protocol](https://github.com/Kortemme-Lab/wiki/blob/main/resources/protocols/RbCl%20Chemically%20Competent%20Cells.pdf) for making competent Top10 E. coli cells for plasmid transformation (for cloning). Chris used it in May 2021 and got good transformation efficiency. It is very similar to the [McManus Lab Protocol](https://mcmanuslab.ucsf.edu/sites/mcmanuslab.ucsf.edu/files/Rubidium%20Chloride%20Competent%20Cell%20Protocol.pdf). 
+
+## Materials
+
+- TFB1:
+  - 100 mM RbCl (MW = 120.92)
+  - 50 mM MnCl2, 4xH~2~O (MW = 197.91)
+  - 30 mM potassium acetate (KCH3CO2, MW = 98.14)
+  - 10 mM CaCl2, 2xH2O (MW = 147.02)
+  - 15% Glycerol
+  - adjust to pH 5.8 with 1M acetic acid (0.2%, 1M CH3COOH), do NOT overshoot, filter sterilze, and store at RT but chill to 4C before use
+- TFB2:
+  - 10 mM MOPS (MW = 209.3) or PIPES
+  - 10 mM RbCl (MW = 120.92)
+  - 75 mM CaCl2, 2xH2O (MW = 147.02)
+  - 15% Glycerol
+  - adjust to pH 6.5 with KOH, do NOT overshoot, filter sterilze, and store at RT but chill to 4C before use
+- LB media and plates
+
+## Steps
+
+1. Culture bacteria
+  - Streak/plate bacteria of choice on LB agar plate.
+  - Inoculate single colony into 2.5 ml of LB + antibiotics (if used)
+  - Incubate overnight in 37C shaker.
+  - Subculture the overnight culture 1:100 by inoculating 1ml into 100ml of pre-warmed LB + antibiotics (if used) in a 250 mL erlenmeyer flask.
+  - Grow at 37C until OD600 reaches 0.4 to 0.6 (~5h)
+2. Collect and treat bacteria.
+  - Cool the culture on ice for 5 min and transfer to a sterile, round-bottomed centrifuge tube
+  - After this point, keep everything cold. Work in cold room and pre‐chill all supplies.
+  - Pellet the cells by centrifugation 4000 x g, 4C, 5 mins.
+  - Discard the supernatant, keep the tube with the pelleted cells on ice.
+  - Gently resuspend the cell pellet in ice-cold TFB1 (30 mL for a 100 ml culture). Combine the resuspended cells in one bottle.
+  - Incubate on ice 90 minutes at 4C.
+  - Pellet the cells by centrifugation 4000 x g, 4C, 5 mins.
+  - Discard the supernatant carefully, keep the tube with the pelleted cells on ice.
+  - Gently resuspend the cell pellet in 4ml ice-cold TFB2.
+  - Incubate on ice 15‐60 mins.
+3. Storage
+  - Aliquot 100 ul/tube for storage at -80C. Quick-freeze the tubes in LN2 or a dry ice/isopropanol bath
+  - Store at ‐80C in freezer boxes without dividers.
