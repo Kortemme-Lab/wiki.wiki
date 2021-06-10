@@ -188,6 +188,7 @@ Tina shared this [protocol](https://github.com/Kortemme-Lab/wiki/blob/main/resou
   - 10 mM CaCl2, 2xH2O (MW = 147.02)
   - 15% Glycerol
   - adjust to pH 5.8 with 1M acetic acid (0.2%, 1M CH3COOH), do NOT overshoot, filter sterilze, and store at RT but chill to 4C before use
+  - **NOTE**: To avoid precipitation of MnO2 (brown colored solution or precipitate), dissolve everything except MnCl2 in 3/4 of the volume, adjust pH to 6.0 with acetic acid, add MnCl2 (dissolved in water), fill up with water nearly to the required total volume and then further adjust the pH to 5.8 if it is not already there. Avoid adding KOH (or any base) to a solution containing a Mn2+ salt!!
 - TFB2:
   - 10 mM MOPS (MW = 209.3) or PIPES
   - 10 mM RbCl (MW = 120.92)
