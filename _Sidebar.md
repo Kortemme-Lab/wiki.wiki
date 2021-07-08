@@ -5,6 +5,7 @@
 - [[Logging on to stuff: a comprehensive guide]]
 - [[New member on-boarding]]
   - [[Outdated information for new lab members]]
+- [[Lab responsibilities]]
 - [[UCSF info (Dept. links, ID cards, HR, etc)]]
   - [[UCSF Seminars]]
 - [[Reimbursements]]
