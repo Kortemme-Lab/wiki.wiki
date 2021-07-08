@@ -9,6 +9,8 @@ Last updated 2021 Jul 07
 - -80C Freezers emergency contact: Chris (backup: Simon)
 - Millipore system filter change and pipette calibration: Cody
 - IT and wet lab computers: Rob
+- XSEDE: Ben J
+- Backrub server: ROSIE?
 - Guybrush backup and Box: Cody
 - Managing Google group, Google calendars, Github, and Slack: Chris and Amy
     - This role is responsible for on-boarding new members
