@@ -1,5 +1,5 @@
 ### [[Home]]
-[[How to use this wiki]]
+[[How to use this wiki + quick links]]
 ***
 ### General
 - [[Logging on to stuff: a comprehensive guide]]
