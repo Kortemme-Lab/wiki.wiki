@@ -1,4 +1,4 @@
-### [[Home]]
+### [[Home, Quick Links]]
 [[How to use this wiki]]
 ***
 ### General
