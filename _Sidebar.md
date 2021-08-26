@@ -1,5 +1,5 @@
 ### [[Home]]
-[[How to use this wiki + quick links]]
+[[How to use this wiki]]
 ***
 ### General
 - [[New member on-boarding]]
