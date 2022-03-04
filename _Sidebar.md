@@ -22,6 +22,7 @@
   - [[Plasmid Record Keeping]]
   - [[BTS Custody Codes]]
 - [[Protocols]]
+- [[Ordering LN2 for the CD]]
 - [[Protease Susceptibility Assay with Yeast Display]]
 - [[Buffers and Reagents]]
 - [[EHS/Safety/Disposal]]
