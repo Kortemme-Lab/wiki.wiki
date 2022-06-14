@@ -46,7 +46,7 @@ Some other useful pages:
 - Click Update (page will reload)
 - Click Proceed to Checkout
 - Edit Procurement department 334030
-- Click Accounting Codes (top of window)
+- Scroll down to Accounting Codes
 - Click Edit (white button, right side of window)
 - Enter appropriate Speedtype --> Save (other values will autofill)
 - If different items in the cart have different funding sources, scroll down and click "Edit" next to each item and update its individual speedtype.
