@@ -7,6 +7,7 @@
 - [[Lab responsibilities]]
 - [[UCSF info (Dept. links, ID cards, HR, etc)]]
   - [[UCSF Seminars]]
+  - [[Printing posters]]
 - [[Reimbursements]]
 - [[Lab contact list]]
 - [[Ordering Info]]
