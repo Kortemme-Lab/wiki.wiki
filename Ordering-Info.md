@@ -42,15 +42,15 @@ Some other useful pages:
 - Click dollar amount of cart (upper right) --> click View my Cart
 - If there are items for different vendors --> select all items from a vendor --> Perform an action --> Move to a new cart
   - One cart per vendor
-- Rename cart "KOR Date LastName Vendor" e.g. "KOR 2017-08-01 Zhang FisherSci"
+- Rename cart "KOR Funding-Source Date LastName Vendor" e.g. "KOR UW-Sloan/Biohub 2022-08-01 Kretschmer FisherSci"
 - Click Update (page will reload)
 - Click Proceed to Checkout
 - Edit Procurement department 334030
 - Scroll down to Accounting Codes
 - Click Edit (white button, right side of window)
-- Enter appropriate Speedtype --> Save (other values will autofill)
+- Enter appropriate Speedtype --> Save (other values will autofill); If using two speedtype, add one with the + symbol and specify the split by %, e.g. 50% in UW-Sloan and 50% in Biohub
 - If different items in the cart have different funding sources, scroll down and click "Edit" next to each item and update its individual speedtype.
-- Assign Cart to Hubert Sylvester. Save him as a favorite the first time you do this.
+- Assign Cart to Peter Lu. Save him as a favorite the first time you do this.
 
 ### Checking past orders/carts
 - Click dollar amount of cart --> click "View my Cart" --> click "Open my Active Shopping Cart" --> Select "View carts" or "View orders"
