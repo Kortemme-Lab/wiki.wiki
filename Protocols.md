@@ -1,11 +1,27 @@
 Protocols on this page:
 
+- Expression and solubility test
+- Chemical transformation and glycerol stocks
+- Affinity protein purification
+- Ordering sequencing in Elim
 - [Spotting yeast from liquid culture on a plate.](#spotting-yeast-from-liquid-culture-on-a-plate)
 - [Yeast Transformation with LiAc](#yeast-transformation-with-liac)
 - [Yeast Colony PCR](#yeast-colony-pcr)
 - [Introducing insertions/deletions using Q5 master mix](#introducing-insertionsdeletions-using-q5-master-mix)
 - [Gibson assembly mix prep](#gibson-assembly-mix-prep)
 - [RbCl Competent Cell Prep](#rbcl-competent-cell-prep)
+
+## Expression and solubility test
+https://docs.google.com/document/d/15R-14rrS25R5wGI8xIB5GGtr7j11Io-RCvqFQIJrRjo/edit?usp=sharing
+
+## Chemical transformation and glycerol stocks
+https://docs.google.com/document/d/1yvBgWy5qZKOD9QvX9V2dHYkPLgI8CpZb00zXySUkbJk/edit?usp=sharing
+
+## Affinity protein purification
+https://docs.google.com/document/d/1_HHqOZmUGwI5xWMWUvjgHrf9rqVGrqivmdkO2dXWsFI/edit?usp=sharing
+
+## Ordering sequencing in Elim
+https://docs.google.com/document/d/13P1Ic7cPaN3fHtChqDd_7kh_75eVxQmwQ_TVwXucj2g/edit?usp=sharing
 
 ## Spotting yeast from liquid culture on a plate.
 - PCRs of yeast DNA (genomic or plasmid) work best from colonies. If your yeast is already on a plate, skip to (2).
