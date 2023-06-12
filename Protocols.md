@@ -4,6 +4,7 @@ Protocols on this page:
 - Chemical transformation and glycerol stocks
 - Affinity protein purification
 - Ordering sequencing in Elim
+- Ordering from Twist
 - [Spotting yeast from liquid culture on a plate.](#spotting-yeast-from-liquid-culture-on-a-plate)
 - [Yeast Transformation with LiAc](#yeast-transformation-with-liac)
 - [Yeast Colony PCR](#yeast-colony-pcr)
@@ -22,6 +23,9 @@ https://docs.google.com/document/d/1_HHqOZmUGwI5xWMWUvjgHrf9rqVGrqivmdkO2dXWsFI/
 
 ## Ordering sequencing in Elim
 https://docs.google.com/document/d/13P1Ic7cPaN3fHtChqDd_7kh_75eVxQmwQ_TVwXucj2g/edit?usp=sharing
+
+## Ordering from Twist
+https://docs.google.com/document/d/1HGlJmbuJ454yYQbzGJEwpcF238NgIqk46xAlqrZPxJM/edit
 
 ## Spotting yeast from liquid culture on a plate.
 - PCRs of yeast DNA (genomic or plasmid) work best from colonies. If your yeast is already on a plate, skip to (2).
