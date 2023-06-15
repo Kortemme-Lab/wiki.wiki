@@ -18,6 +18,7 @@
 - [[Wet lab duties]]
 - [[Wet Lab Clean-up]]
 - [[Chemical Inventory]]
+- [[Kortemme Inventory]]
 - [[Inventory instructions]]
   - [[Freezer storage Google doc link and instructions]]
   - [[Plasmid Record Keeping]]
