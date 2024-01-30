@@ -152,7 +152,7 @@ Load samples on the gel
 Load samples on the gel and run at 125 V for about an hour or until dye front has reached the bottom of the gel 
 Wash, Stain, and Destain gel
 
-## [Chemical transformation and glycerol stocks]
+## Chemical transformation and glycerol stocks
 https://docs.google.com/document/d/1yvBgWy5qZKOD9QvX9V2dHYkPLgI8CpZb00zXySUkbJk/edit?usp=sharing
 (please edit as needed)
 Chemical transformation and Glycerol Stocks/Overnights
@@ -492,7 +492,7 @@ Run 2x5CV wash buffer.
 At this point, the resin should be white again.
 Store resin in 2CV wash buffer at 4C. (It can also be stored in the regeneration buffer if you don’t have the time to do all of the regeneration steps).
 
-## [Ordering sequencing in Elim]
+## Ordering sequencing in Elim
 https://docs.google.com/document/d/13P1Ic7cPaN3fHtChqDd_7kh_75eVxQmwQ_TVwXucj2g/edit?usp=sharing
 Ordering Sequencing in Elim
 
