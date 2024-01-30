@@ -1,8 +1,8 @@
 Protocols on this page:
 
 - [FPLC protocol](#fplc-protocol)
-- [Collecting/processing NOESY/HCCH TOCSY experiments](#collecting/processing-noesy/hcch-tocsy-experiments)
-- [Collecting backbone/sidechain triple resonance experiments and data processing](#collecting-backbone/sidechain-triple-resonance-experiments-and-data-processing)
+- [Collecting and processing NOESY and HCCH TOCSY experiments](#collecting-and-processing-noesy-and-hcch-tocsy-experiments)
+- [Collecting backbone and sidechain triple resonance experiments and data processing](#collecting-backbone-and-sidechain-triple-resonance-experiments-and-data-processing)
 - [Collecting a DOSY](#collecting-a-dosy)
 - [Acquiring an N15 HSQC](#acquiring-an-n15-hsqc)
 - [Manually checking NMRtist assignments in CCPNMR](#manually-checking-nmrtist-assignments-in-CCPNMR)
@@ -189,7 +189,7 @@ Timer (volume): 1.5 column volumes
 Action: end
 
 
-## Collecting/processing NOESY/HCCH TOCSY experiments
+## Collecting and processing NOESY and HCCH TOCSY experiments
 https://docs.google.com/document/d/1JCD7oaHxNqL4n45FXPPUuiP8FLYVq_LNcj4WL52MpSY/edit
 To set up adiabatic decoupling:
 13C decoupling:
