@@ -312,7 +312,7 @@ Go into terminal and convert the N15 NOESY:
 ./ucsfdata -o2 <downfield limit spectrum> → will also update the top edge of the spectrum 
 Compare to the HSQC 
 
-## Collecting backbone/sidechain triple resonance experiments and data processing
+## Collecting backbone and sidechain triple resonance experiments and data processing
 https://docs.google.com/document/d/15v2rGB0ZvQcAlb3jDqvGGUpwhxVQeJCVapkXpJXjkoQ/edit?usp=sharing
 Experiment descriptions
 Avance 3D manual
