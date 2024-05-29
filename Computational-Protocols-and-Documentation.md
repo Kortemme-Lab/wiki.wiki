@@ -1,9 +1,13 @@
 Protocols on this page:
 
+- Setting up a Wynton account
 - Setting up RF Diffusion on wynton and basic runs
 - Setting up dl_binder_design on wynton and basic runs
 - Guide and set-up for proteingenerator
 - GROMACS protocol for Wynton
+
+## Setting up a Wynton account
+https://docs.google.com/document/d/1qrhF4x0cBwMQrfr18BMtzMhairp2ST08kaZWYexI_LU/edit?pli=1#heading=h.3rjtr8mtfq8d
 
 ## Setting up RF Diffusion on wynton and basic runs
 https://docs.google.com/document/d/1JmWTK9Wxtyc_V65Bq3we4ZiuGs56385oQ7L34i76ZyI/edit?usp=sharing
