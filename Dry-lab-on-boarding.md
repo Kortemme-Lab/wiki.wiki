@@ -1,11 +1,11 @@
-# Setting up your Wynton account
+## Setting up your Wynton account
 add info here
 
-# Setting up Conda
+## Setting up Conda
 add info here
 
-# Software installation
+## Software installation
 add link here
 
-# Globus transfer set up
+## Globus transfer set up
 add info here
