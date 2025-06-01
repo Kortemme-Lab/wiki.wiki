@@ -33,6 +33,7 @@
 ***
 ### Dry Lab
   - [[Dry lab on-boarding]]
+  - [[Software on Wynton]]
   - [[Dry lab duties]]
   - [[IT system]]
     - [[User account instructions]]
