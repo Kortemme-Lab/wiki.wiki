@@ -1,6 +1,6 @@
 More general details here
 
-Important code snippets for small molecule binder design
+Important code snippets for small molecule binder design: \n
 How to load a small molecule-containing protein into pyrosetta
 ```
 ligparams=[ligname.params]
