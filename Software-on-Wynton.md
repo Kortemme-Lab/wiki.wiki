@@ -1,7 +1,7 @@
 ## Software list
 ### Chai
 1. Get .sif file (9GB). The .sif file is also in our group folder
-apptainer pull oras://docker.io/nicholasfreitas/chai-1:latest
+`apptainer pull oras://docker.io/nicholasfreitas/chai-1:latest`
 
 2. Make environment according to chai-lab github details
 - Make sure conda has the latest stable version of pytorch + cuda
