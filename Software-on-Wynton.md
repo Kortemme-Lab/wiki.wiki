@@ -29,6 +29,14 @@ output_cif_paths = run_inference(
 4. Make a shell script with the following command:
 `apptainer run --nv chai-1_latest.sif python predict_structure.py`
 
+5. Your fasta can only contain one design per fasta, and has to be named in a certain way:
+```
+>protein|name=D1 #Must start with "protein"
+ETPYAKILKKAIEDIEKGEMTLEEAFIYIIEKLYEYDKPLNLPWQKIIDENISKFKQKKISFEEAVLNLNTELYKLFSKLKHPMAKIYKKFIENWESGKKTFEESFLESLKLSYKLYSKL
+>ligand|name=chl #Must start with "ligand"
+C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C
+```
+
 
 
 ## Make your own apptainers
