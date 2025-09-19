@@ -40,3 +40,84 @@ How to make params file from .sdf file of small molecule. You can get .sdf from 
 ```
 <PATH/TO/ROSETTA/INSTALL/main/source/scripts/python/public/molfile_to_params.py -n {ligandname} -p {ligandname} {ligandname.sdf}
 ```
+
+# Code snippets for the filters listed above:
+
+Radius of gyration
+```
+from Bio.PDB.PDBParser import PDBParser
+parser = PDBParser(QUIET=True)
+def Rg(filename):
+    # This function from Catherine Kuhn. Thanks Catherine!!
+    #Calculates the Radius of Gyration (Rg) of a protein given its .pdb 
+    #structure file. Returns the Rg integer value in Angstrom.
+    coord = list()
+    mass = list()
+    Structure = open(filename, 'r')
+    for line in Structure:
+        try:
+            line = line.split()
+            x = float(line[6])
+            y = float(line[7])
+            z = float(line[8])
+            coord.append([x, y, z])
+            if 'C' in line[2]:
+                mass.append(12.0107)
+            elif line[2] == 'O':
+                mass.append(15.9994)
+            elif line[2] == 'N':
+                mass.append(14.0067)
+            elif line[2] == 'S':
+                mass.append(32.065)
+        except:
+            pass
+    xm = [(m*i, m*j, m*k) for (i, j, k), m in zip(coord, mass)]
+    tmass = sum(mass)
+    rr = sum(mi*i + mj*j + mk*k for (i, j, k), (mi, mj, mk) in zip(coord, xm))
+    mm = sum((sum(i) / tmass)**2 for i in zip(*xm))
+    rg = math.sqrt(rr / tmass-mm)
+    return(round(rg, 3))
+```
+
+Burial / % residues considered "core"
+```
+import numpy as np
+from Bio.PDB.SASA import ShrakeRupley
+from Bio.PDB.PDBParser import PDBParser
+parser = PDBParser(QUIET=True)
+
+probe_size=1.4 #1.4 if protein has sidechains. Around 3.0 if no sidechains
+cutoff = 15 # If residue SASA is below 15, then it is considered "core"
+fn="path/to/your/protein.pdb"
+structure = parser.get_structure("stuct", fn)
+model = structure[0]
+sr = ShrakeRupley(probe_radius=probe_size)
+sr.compute(structure[0], level="R")
+my_list = []
+    for chain in structure[0]:
+         for res in chain:
+             my_list.append((res.get_resname(),round(res.sasa,2)))
+resi_exp = my_list
+all_v=np.array([r[1] for r in resi_exp])
+core_percent=len(np.where(all_v<cutoff)[0])/len(all_v)
+```
+Loop / helix / strand percent and longest loop
+```
+def get_longest_loop(SS_str):
+    max_count = 0
+    current_count = 0
+    for char in SS_str:
+        if char == 'L':
+            current_count += 1
+            max_count = max(max_count, current_count)
+        else:
+            current_count = 0
+    return max_count
+from pyrosetta import rosetta.protocols.moves.DSSPMover()
+DSSP = DsspMover()
+DSSP.apply(pose)
+SS=[x for x in pose.secstruct()]
+H=len([x for x in SS if x=="H"])/len(SS)
+E=len([x for x in SS if x=="E"])/len(SS)
+longest_loop=get_longest_loop(pose.secstruct())
+```
