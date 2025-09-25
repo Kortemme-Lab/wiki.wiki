@@ -121,3 +121,13 @@ H=len([x for x in SS if x=="H"])/len(SS)
 E=len([x for x in SS if x=="E"])/len(SS)
 longest_loop=get_longest_loop(pose.secstruct())
 ```
+Expected runtimes for prediction. All without MSA or template for a ~120 residue protein. Not precise! Is a rough average over the times the jobs have run on the Wynton GPU cluster. But can give you an order of magnitude estimate of how many GPUs or hours you need.
+Model | Approx runtime
+--|--
+AF2 | 120 designs per hour (5 models)
+Chai | 11.25 designs per hour (5 models)
+AF3 | 30 designs per hour (5 models)
+Boltz | 
+
+
+
