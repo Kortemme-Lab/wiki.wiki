@@ -127,7 +127,7 @@ Model | Approx runtime
 AF2 | 120 designs per hour (5 models)
 Chai | 11.25 designs per hour (5 models)
 AF3 | 30 designs per hour (5 models)
-Boltz | 
+Boltz | 175 designs per hour on A40 (1 model)
 RF3 | 17 designs per 24 hours on A40 (5 models)
 
 
