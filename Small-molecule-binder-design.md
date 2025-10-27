@@ -40,6 +40,23 @@ How to make params file from .sdf file of small molecule. You can get .sdf from 
 ```
 <PATH/TO/ROSETTA/INSTALL/main/source/scripts/python/public/molfile_to_params.py -n {ligandname} -p {ligandname} {ligandname.sdf}
 ```
+How to calculate motif RMSD. This method involves extracting motif residues of the prediction into a new pose named "m" then comparing that pose to a "true" motif pose (also made of disembodied residues) called "motif_pose". You also need to know where in the protein the motif residues are
+```
+# First, load prediction as sample_pose
+# Then, load motif pdb as motif_pose
+motif_loc=[10,25,60,90] #example motif location. Load this however you want
+m=Pose()
+for idx,res in enumerate(sample_pose.sequence(),1):
+    if idx in motif_loc:
+        temp=sample_pose.residue(idx).clone()
+        m.append_residue_by_jump(temp,1)
+# Now, remove ligand residues so that inconsistent presence of ligand doesn't cause errors
+# example:
+pyrosetta.rosetta.protocols.grafting.delete_region(motif_pose,motif_pose.total_residue(),motif_pose.total_residue())
+align(motif_pose,m, range(1,m.total_residue()+1)) 
+rmsd_dict["motif_ha_RMSD"]=pyrosetta.rosetta.core.scoring.all_atom_rmsd(m,motif_pose)
+rmsd_dict["motif_Ca_RMSD"]=pyrosetta.rosetta.core.scoring.CA_rmsd(m,motif_pose)
+```
 
 # Code snippets for the filters listed above:
 
