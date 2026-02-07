@@ -24,3 +24,7 @@ https://docs.google.com/document/d/1VERpYN6O_CJxVrAcpkT32jIC1Ogbsn_9A3BrbPQk9G0/
 
 ## Link to Rosetta ML bootcamp (has a lot of great instructions on installing DL protein design tools): 
 https://sweltering-waterfall-a22.notion.site/ML-Bootcamp-2024-Rosetta-Sponsored-17b339ff724947a6a24de77fa04d1024
+
+## How to fun Boltz-2 with a small molecule input
+https://docs.google.com/document/d/1kIoTEEXZ5aCWzYuTItUtHpWXXTbFUt4TTi8H49w0J00/edit?usp=sharing
+
