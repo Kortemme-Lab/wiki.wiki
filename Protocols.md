@@ -739,6 +739,9 @@ Comment out line 182 (i.e. change __attribute__ ((format (printf, 1, 2))) to //_
 
 ## Acquiring an N15 HSQC
 https://docs.google.com/document/d/1CoQb7r7V4nWjDKA2qgIaKpCEPdQAWPMtXL5KX9LxkoU/edit
+
+Topspin tips: https://docs.google.com/document/d/1ksYcggsa5NLCiGOM4MsCZ56hyQmYHBHEIFjXbRVMwPE/edit?usp=sharing
+
 Experiment description
 The N15 HSQC is like a fingerprint for your protein and is typically the first heteronuclear expt performed. It shows H-N correlations (mostly backbone amide groups but also Trp, Asn, and Gln sidechain groups). It is a good primary assessment of whether your protein is stably folded, has dynamics, or binds to ligand. 
  
