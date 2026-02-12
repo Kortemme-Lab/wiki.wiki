@@ -3,29 +3,6 @@
 * Generate pdb of binding motif residues from PDB or BSFF > motif conditioned structure generation > sequence design
 * Motifless design like in Krishna et al. (2024) RFdiffusion All Atom yields high shape complementarity
 
-# Some important filters
-filter | stage | example cutoff
----|---|---
-radius of gyration | after backbone generation | 13-17
-secondary structure content | after bb gen | 0.75
-helical ratio | after bb gen | none 
-ligand SASA | after bb gen | 50-100
-pLDDT | AF2 | 90
-Motif Calpha RMSD | AF2 | 1 A
-Motif heavy atom RMSD | AF2 | 1.5-2 A (strict)
-Motif backbone+Cb RMSD | AF2 | 1-1.5A (lenient)
-BUNS2interface | after AF2 | 0-3
-hbonds to ligand | | 3+
-shape complementarity |  | > 0.6
-packing | | > 0.6
-ligand hydrophobic SASA | |<40
-boltzmann rotamer score | | < -0.3
-contact molecular surface | |>150
-ddG | |< -20
-
-
-
-
 # Important code snippets for small molecule binder design:
 
 How to load a small molecule-containing protein into pyrosetta
@@ -57,6 +34,69 @@ align(motif_pose,m, range(1,m.total_residue()+1))
 rmsd_dict["motif_ha_RMSD"]=pyrosetta.rosetta.core.scoring.all_atom_rmsd(m,motif_pose)
 rmsd_dict["motif_Ca_RMSD"]=pyrosetta.rosetta.core.scoring.CA_rmsd(m,motif_pose)
 ```
+How to calculate ligand RMSD
+```
+def get_ligand_atoms_heavy(pose):
+    ligand_res = pose.residue(pose.size())  # last residue
+    atoms = []
+    for j in range(1, ligand_res.natoms() + 1):
+        name = ligand_res.atom_name(j).strip()
+        if "H" not in name:
+            xyz = ligand_res.xyz(j)
+            atoms.append((name, (xyz.x, xyz.y, xyz.z)))
+    return atoms
+
+def rmsd(coords1, coords2):
+    c1 = np.array(coords1, dtype=float)
+    c2 = np.array(coords2, dtype=float)
+    if c1.shape != c2.shape:
+        raise ValueError("Coordinate arrays must have the same shape")
+    diff = c1 - c2
+    return np.sqrt((diff ** 2).sum() / c1.shape[0])
+
+def ligand_RMSD_calc(ref_pose,des_pose,ligparams):
+    res_set=list(range(1,des_pose.total_residue()-1))
+    align(des_pose,ref_pose,res_set)
+    #
+    des_ligxyz=get_ligand_atoms_heavy(des_pose)
+    des_ligxyz.sort()
+    ref_ligxyz=get_ligand_atoms_heavy(ref_pose)
+    ref_ligxyz.sort()
+    lig_rmsd=rmsd([x[1] for x in des_ligxyz],[x[1] for x in ref_ligxyz])
+    return lig_rmsd
+```
+Some of the above functions use this alignment function:
+```
+def align(pose, reference_pose, res_set):
+    '''
+    Superimpose pose onto reference_pose
+    '''
+    superimpose_residues = rosetta.utility.vector1_unsigned_long() # need this type
+    for residue in res_set:
+        superimpose_residues.append(residue)
+    rosetta.protocols.toolbox.pose_manipulation.superimpose_pose_on_subset_CA(pose, reference_pose, superimpose_residues)
+```
+
+# Some important filters
+filter | stage | example cutoff
+---|---|---
+radius of gyration | after backbone generation | 13-17
+secondary structure content | after bb gen | 0.75
+helical ratio | after bb gen | none 
+ligand SASA | after bb gen | 50-100
+pLDDT | AF2 | 90
+Motif Calpha RMSD | AF2 | 1 A
+Motif heavy atom RMSD | AF2 | 1.5-2 A (strict)
+Motif backbone+Cb RMSD | AF2 | 1-1.5A (lenient)
+BUNS2interface | after AF2 | 0-3
+hbonds to ligand | | 3+
+shape complementarity |  | > 0.6
+packing | | > 0.6
+ligand hydrophobic SASA | |<40
+boltzmann rotamer score | | < -0.3
+contact molecular surface | |>150
+ddG | |< -20
+
 
 # Code snippets for the filters listed above:
 
