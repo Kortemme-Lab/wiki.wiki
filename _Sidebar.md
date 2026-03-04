@@ -9,7 +9,6 @@
   - [[UCSF Seminars]]
   - [[Printing posters]]
 - [[Reimbursements]]
-- [[Lab contact list]]
 - [[Ordering Info]]
 ***
 ### Wet Lab
