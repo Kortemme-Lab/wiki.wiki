@@ -35,7 +35,10 @@ def align(pose, reference_pose, res_set):
         superimpose_residues.append(residue)
     rosetta.protocols.toolbox.pose_manipulation.superimpose_pose_on_subset_CA(pose, reference_pose, superimpose_residues)
 ```
-
+How to troubleshoot pyrosetta code
+1. Search RosettaCommons slack for function name (How to get added to slack? Easiest way is to ask a more senior lab member to add you)
+2. Search on github for your function name
+3. Pyrosetta documentation [here](https://graylab.jhu.edu/PyRosetta.documentation/pyrosetta.rosetta.html), though this often just tells you the input and output types for the function
 
 
 
