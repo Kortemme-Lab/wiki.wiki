@@ -14,3 +14,5 @@ Here are quick links to the platforms we use. Further down are (will be) instruc
 - [Public lab website](http://kortemmelab.ucsf.edu/)
 - [Internal lab website](https://guybrush.ucsf.edu/local/)
 - [Old wiki](https://guybrush.ucsf.edu/html/wiki/index.php/Main_Page), a Mediawiki currently hosted on guybrush
+- [Lab jobs 2025](https://docs.google.com/spreadsheets/d/1G86vRY4YqjPx3-lXPqjGEC8IkbfnRbDMI2W3Z6hSYEM/edit?usp=sharing)
+- [Freezer map](https://drive.google.com/drive/folders/1ZzZ8RHJqUpWjQ-t8GB0oTnF71tCNESwQ)
