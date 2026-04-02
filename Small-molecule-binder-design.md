@@ -189,11 +189,12 @@ RF3 | 17 designs per 24 hours on A40 (5 models)
 
 Rosetta scoring:
 An example script that calculates many rosetta scores
+
 Important notes:
 * This script doesn't relax and will give bad values if your structure is not fastrelaxed. Figure out how to relax your protein before scoring
 * This script calculates ligand-specific properties by looking for chain X, which is the ligand. You must figure out how to rename your ligand as chain X before running this script. An easy way is directly editing the pdb file as a text file and editing the ligand's atom lines.
 * This script takes a long time because of these scores: DDG, contact_molsurf, boltz. If timing becomes limiting, you can separate these scripts out and only run them for certain designs.
-* Many flags from Connor's small molecule scoring optimization
+* Many flags from Connor's small molecule scoring optimization at the end of the call command. I'm not totally sure what they do or what the difference is if i don't include them (--MNC)
 * How to run this script:
 run_score.sh
 ```
