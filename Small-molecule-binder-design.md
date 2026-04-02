@@ -187,5 +187,99 @@ AF3 | 30 designs per hour (5 models)
 Boltz | 175 designs per hour on A40 (1 model)
 RF3 | 17 designs per 24 hours on A40 (5 models)
 
+Rosetta scoring:
+An example script that calculates many rosetta scores
+Important notes:
+* This script doesn't relax and will give bad values if your structure is not fastrelaxed. Figure out how to relax your protein before scoring
+* This script calculates ligand-specific properties by looking for chain X, which is the ligand. You must figure out how to rename your ligand as chain X before running this script. An easy way is directly editing the pdb file as a text file and editing the ligand's atom lines.
+* This script takes a long time because of these scores: DDG, contact_molsurf, boltz. If timing becomes limiting, you can separate these scripts out and only run them for certain designs.
+* Many flags from Connor's small molecule scoring optimization
+* How to run this script:
+run_score.sh
+```
+file_in=YOUR_PDB.pdb
+file_out=UNIQUE_NAME.json
+ligparams=ligname.params # See above for how to make this file from a .pdb of your ligand
 
+/wynton/home/kortemme/xingjiepan/Softwares/Rosetta/Rosetta/main/source/bin/rosetta_scripts.default.linuxgccrelease -in:file:silent $file_in -parser:protocol WHERE_U_PUT_FILE/all_scores.xml -in:file::extra_res_fa $ligparams -ignore_unrecognized_res -load_PDB_components False -scorefile_format json -out:file:score_only $file_out -run:nblist_autoupdate -parser:view -jd2:ntrials=1 -packing:no_optH=false -packing:flip_HNQ -packing:extrachi_cutoff=1 -packing:use_input_sc -packing:linmem_ig=10 -packing:ex1 -packing:ex2 -corrections:score:no_his_his_pairE -corrections:score:lj_hbond_hdis=1.75 -corrections:score:lj_hbond_OH_donor_dis=2.6 -corrections:beta_nov16 -enzdes:bb_min_allowed_dev=0.05 -enzdes:detect_design_interface -enzdes:cut1=4 -enzdes:cut2=6 -enzdes:cut3=8 -enzdes:cut4=10
+```
+Below is the script all_scores.xml, which is referenced in the above bash script
+```
+<ROSETTASCRIPTS>
+  <SCOREFXNS>
+    <ScoreFunction name="beta" weights="beta_nov16"/>
+  </SCOREFXNS>
+  <RESIDUE_SELECTORS>
+    <Chain name="chX" chains="X"/>
+    <Neighborhood name="chX_neighbors" distance="8.0">
+      <Chain chains="X"/>
+    </Neighborhood>
+    <Not name="all_but_chX">
+        <Chain chains="X"/>
+    </Not>
+  </RESIDUE_SELECTORS>
+  <TASKOPERATIONS>
+    <DetectProteinLigandInterface name="enzto" cut1="4" cut2="6" cut3="8" cut4="10" design="1"/>
+    <InitializeFromCommandline name="ifc"/>
+  </TASKOPERATIONS>
+  <FILTERS>
+    <ResidueCount name="nres" />
+    <ResidueCount name="nres_bs" residue_selector="chX_neighbors" />
+    <ShapeComplementarity name="shape_comp" jump="1" confidence="0.0"/>
+    <PackStat name="packstat" threshold="0.0" confidence="0.0"/>
+    <HbondsToResidue name="hbtolig" scorefxn="beta" partners="0" backbone="true" residue="1X" confidence="0.0"/>
+    <OversaturatedHbondAcceptorFilter name="oversat" scorefxn="beta" max_allowed_oversaturated="10" consider_mainchain_only="false" confidence="0.0"/>
+    <OversaturatedHbondAcceptorFilter name="ligoversat" scorefxn="beta" acceptor_selector="chX" max_allowed_oversaturated="10" consider_mainchain_only="false" confidence="0.0"/>
+    <CavityVolume name="cav" confidence="0.0"/>
+    <ExposedHydrophobics name="exphyd" confidence="0.0"/>
+    <BuriedUnsatHbonds name="buns_bb_heavy" report_bb_heavy_atom_unsats="true" scorefxn="beta" cutoff="10" residue_surface_cutoff="20.0" ignore_surface_res="true" confidence="0.0"/>
+    <BuriedUnsatHbonds2 name="buns2interface" jump_number="1" generous_hbonds="1" scorefxn="beta" confidence="0.0"/>
+    <BuriedUnsatHbonds name="buns_sc_heavy" report_sc_heavy_atom_unsats="true" scorefxn="beta" cutoff="10" residue_surface_cutoff="20.0" ignore_surface_res="true" confidence="0.0"/>
+    <ContactMolecularSurface name="contact_molsurf" target_selector="chX" binder_selector="all_but_chX" />
+    <Ddg name="ddg" confidence="0" repeats="3" jump="1"/>
+    <RotamerBoltzmannWeight name="boltz" scorefxn="beta" ddG_threshold="0" task_operations="ifc,enzto" jump="1" unbound="1" temperature="0.8" skip_ala_scan="1" skip_report="1" no_modified_ddG="1"/>
+    <EnergyPerResidue name="bs_farep_per_res" scorefxn="beta" score_type="fa_rep" whole_interface="1" jump_number="1" interface_distance_cutoff="8.0" confidence="0.0"/>
+    <EnergyPerResidue name="bs_faatr_per_res" scorefxn="beta" score_type="fa_atr" whole_interface="1" jump_number="1" interface_distance_cutoff="8.0" confidence="0.0"/>
+    <EnergyPerResidue name="bs_faelec_per_res" scorefxn="beta" score_type="fa_elec" whole_interface="1" jump_number="1" interface_distance_cutoff="8.0" confidence="0.0"/>
+    <EnergyPerResidue name="bs_fasol_per_res" scorefxn="beta" score_type="fa_sol" whole_interface="1" jump_number="1" interface_distance_cutoff="8.0" confidence="0.0"/> -->
+  </FILTERS>
+  <SIMPLE_METRICS>
+    <SasaMetric name="lig_hphobe_sasa" residue_selector="chX" sasa_metric_mode="hydrophobic_sasa" />
+  </SIMPLE_METRICS>
+  <MOVERS>
+    <RunSimpleMetrics name="run_metrics1" metrics="lig_hphobe_sasa" prefix="lighphobe"/>
+    </MinMover> -->
+    <AddConstraintsToCurrentConformationMover name="c2sc" bb_only="1"/> -->
+  </MOVERS>
+  <PROTOCOLS>
+    <!-- <Add mover_name="c2sc"/> -->
+    <!-- <Add mover_name="fr"/> -->
+    <Add mover_name="run_metrics1"/>
+    <Add filter_name="nres"/>
+    <Add filter_name="nres_bs"/>
+    <Add filter_name="shape_comp"/>
+    <!-- <Add filter_name="tsasaint"/> -->
+    <!-- <Add filter_name="acc"/> -->
+    <Add filter_name="cav"/>
+    <Add filter_name="exphyd"/>
+    <Add filter_name="buns_bb_heavy"/>
+    <Add filter_name="buns_sc_heavy"/>
+    <Add filter_name="buns2interface"/>
+    <!-- <Add filter_name="dsasa"/> -->
+    <Add filter_name="packstat"/>
+    <Add filter_name="hbtolig"/>
+    <Add filter_name="oversat"/>
+    <Add filter_name="ligoversat"/>
+    <Add filter_name="contact_molsurf"/>
+    <Add filter_name="ddg"/>
+    <Add filter_name="boltz"/>
+    <!-- <Add filter_name="bsE_per_res"/>
+    <Add filter_name="bs_farep_per_res"/>
+    <Add filter_name="bs_faatr_per_res"/>
+    <Add filter_name="bs_faelec_per_res"/>
+    <Add filter_name="bs_fasol_per_res"/> -->
+  </PROTOCOLS>
+  <OUTPUT/>
+</ROSETTASCRIPTS>
 
+```
