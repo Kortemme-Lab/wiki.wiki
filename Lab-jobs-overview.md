@@ -1,1 +1,0 @@
-## Lab jobs spreadsheet: https://docs.google.com/spreadsheets/d/1GTvNzAMpnOq0wi8mMTz3SW2IFk1xkxQfN4rQZkE2cPc/edit?gid=0#gid=0
